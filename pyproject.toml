@@ -1,5 +1,5 @@
 [project]
-name = "gnn-deferred-30-coupled-city"
+name = "gnn-domain-coupled-city"
 description = "The city as coupled infrastructure: hourly co-simulation of an electric bus depot and community energy feeder"
 version = "2026.12.23"
 requires-python = ">=3.14"
