@@ -2,18 +2,27 @@
   "alt": "Graphical abstract. Seven variants of an electric bus depot coupled to a CityLearn two-building community-energy feeder run over 1,095 held-out service days each (7,665 day runs) on a shared hourly clock with energy balances closing exactly. Versus separate control, centralized scheduling cuts missed trips from 3,523 to 42 and mean peak from 228.2 to 220.2 kW while raising mean energy cost from 611.7 to 638.3 EUR/day. All missed trips occur on route B, which falls from 23.846 to 0.275 waiting min/passenger under centralization. Synthetic two-system co-simulation; no citywide or deployment claim.",
   "category": "Systems integration",
   "components": {
+    "scripts/check_evidence.py": "e7692b00f759649deff90bc6da4ecc9ead39d83926fffd0c864e7a8fa60cb2a6",
     "scripts/illustrate.py": "5e256a6a95581e8cc89d087c503fd96369cffd8d9aae3cd9a0cadab229569c8f",
     "scripts/offline.py": "22aa90ea607491b6d07afab285ce9f5f5dd9e580a1dcdcc126ddc1b059ebe614",
     "scripts/register.py": "bcfa8a3a72ccc5fb16e4a2e66338c14127208a9d2f2adbc7d9b4cbc59e0d0d7a",
-    "scripts/check_evidence.py": "e7692b00f759649deff90bc6da4ecc9ead39d83926fffd0c864e7a8fa60cb2a6",
-    "tests/test_publication.py": "a0b3da7a5c3e1c05b00799277b77a16dceaa7e27bb70d517fc7151361a826b17"
+    "tests/test_publication.py": "960326fd891588f249f489acbff408ec585b7184250c788f7b90043621d8b722"
   },
+  "concept_doi": "10.5281/zenodo.25579912",
+  "conceptrecid": "25579912",
+  "doi": "10.5281/zenodo.25579913",
+  "doi_status": "10.5281/zenodo.25579913",
+  "github_release": "https://github.com/ActiveInferenceInstitute/gnn-domain-coupled-city/releases/tag/v2026.12.23",
   "heading": "When should the bus fleet and the grid plan together?",
-  "release_status": "unreleased",
+  "publication_date": "2026-12-23",
+  "release_status": "published",
+  "release_tag": "v2026.12.23",
   "studies": [
     "Coupled-city variant comparison",
     "Delay, link removal and route distribution"
   ],
   "title": "The city as coupled infrastructure: when should the bus fleet and the grid plan together?",
-  "version": "2026.12.23"
+  "version": "2026.12.23",
+  "zenodo_record_id": "25579913",
+  "zenodo_record_url": "https://zenodo.org/records/25579913"
 }
