@@ -3,20 +3,20 @@
   "category": "Systems integration",
   "components": {
     "scripts/check_evidence.py": "e7692b00f759649deff90bc6da4ecc9ead39d83926fffd0c864e7a8fa60cb2a6",
-    "scripts/illustrate.py": "5e256a6a95581e8cc89d087c503fd96369cffd8d9aae3cd9a0cadab229569c8f",
+    "scripts/illustrate.py": "26497ee82b0a5aacfc9326abfc3243affbf4617d7fda936e254d72bae3e5f33f",
     "scripts/offline.py": "22aa90ea607491b6d07afab285ce9f5f5dd9e580a1dcdcc126ddc1b059ebe614",
     "scripts/register.py": "bcfa8a3a72ccc5fb16e4a2e66338c14127208a9d2f2adbc7d9b4cbc59e0d0d7a",
-    "tests/test_publication.py": "960326fd891588f249f489acbff408ec585b7184250c788f7b90043621d8b722"
+    "tests/test_publication.py": "9323aaf0dfb2016da9161a1e70bb162d1f789f868ebeaeddbb635697c74277d1"
   },
   "concept_doi": "10.5281/zenodo.25579912",
   "conceptrecid": "25579912",
   "doi": "10.5281/zenodo.25579913",
   "doi_status": "10.5281/zenodo.25579913",
-  "github_release": "https://github.com/ActiveInferenceInstitute/gnn-domain-coupled-city/releases/tag/v2026.12.23",
+  "github_release": "https://github.com/ActiveInferenceInstitute/gnn-domain-coupled-city/releases/tag/v2026.12.23.1",
   "heading": "When should the bus fleet and the grid plan together?",
   "publication_date": "2026-12-23",
   "release_status": "published",
-  "release_tag": "v2026.12.23",
+  "release_tag": "v2026.12.23.1",
   "studies": [
     "Coupled-city variant comparison",
     "Delay, link removal and route distribution"

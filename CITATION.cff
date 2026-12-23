@@ -22,7 +22,7 @@ keywords:
 identifiers:
   - type: doi
     value: 10.5281/zenodo.25579913
-    description: "Version DOI for v2026.12.23"
+    description: "Version DOI for v2026.12.23.1"
   - type: doi
     value: 10.5281/zenodo.25579912
     description: "Concept DOI for the preprint series"

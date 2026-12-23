@@ -9,7 +9,7 @@ gains on one route or fail when shared messages are stale. Co-simulation provide
 these trade-offs under a common clock, common shocks and explicit feasible bounds.
 
 This paper asks **when the bus fleet and the grid plan together** in a two-system coupled-city
-study. It is Deferred Study 30 of the Active Inference Institute GNN program, the `Integrate`
+study. It is GNN Research Study 30 of the Active Inference Institute GNN program, the `Integrate`
 capstone that links Study 09 transit coordination and Study 12 community energy. We reuse pinned
 public inputs: CityLearn `v3.8.4` challenge-2021 weather/load/PV/schema files for two buildings
 [@citylearn; @activeinferenceenergy] and Study 09's public two-route, three-bus-per-route,

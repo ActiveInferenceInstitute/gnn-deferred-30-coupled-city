@@ -99,7 +99,7 @@ def write_json(path: Path, value: Any) -> None:
 def collect_protocol() -> dict[str, Any]:
     return {
         "schema": "coupled-city-pilot-protocol/v1",
-        "study": "Deferred Study 30: The city as coupled infrastructure",
+        "study": "GNN Research Study 30: The city as coupled infrastructure",
         "date": "2026-12-22",
         "release_boundary": "Local exploratory co-simulation only. No remote writes, publication, merge or deposit. No citywide or delivery claim.",
         "sources": raw_manifest_receipt(),
@@ -362,7 +362,7 @@ def write_report(path: Path, analysis: dict[str, Any]) -> None:
     lines = [
         "# The city as coupled infrastructure pilot",
         "",
-        "Local exploratory two-system co-simulation for Deferred Study 30: pinned CityLearn 2021 two-building community energy and a Study 09-derived electric bus depot. No remote write or public release occurred.",
+        "Local exploratory two-system co-simulation for GNN Research Study 30: pinned CityLearn 2021 two-building community energy and a Study 09-derived electric bus depot. No remote write or public release occurred.",
         "",
         "## Gate checks",
         "",

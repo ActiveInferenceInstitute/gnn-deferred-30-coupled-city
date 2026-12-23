@@ -35,7 +35,7 @@ outputs and writes the offline edition and receipt.
 : Evidence map from reported claims to local records and scope. {#tbl:evidence-map}
 
 The historical local pilot receipt is `verification.json` (schema
-`gnn-deferred-study-verification/v1`), with logs and test inventory under `verification/`. The
+`gnn-research-study-verification/v1`), with logs and test inventory under `verification/`. The
 paper receipt is `paper/receipt.json`; it records page count, figure count, offline HTML digest,
 PDF digest, source revision, release status and evidence manifest digest. The tracked manuscript
 artifacts are `paper/gnn-domain-coupled-city.pdf` and `.html`.
@@ -53,7 +53,7 @@ citation and FAIR-data practice [@smith2016software; @wilkinson2016fair].
 This is a public research preprint: the version DOI is
 [10.5281/zenodo.25579913](https://doi.org/10.5281/zenodo.25579913), the concept DOI is
 [10.5281/zenodo.25579912](https://doi.org/10.5281/zenodo.25579912), the source release is
-[v2026.12.23](https://github.com/ActiveInferenceInstitute/gnn-domain-coupled-city/releases/tag/v2026.12.23),
+[v2026.12.23.1](https://github.com/ActiveInferenceInstitute/gnn-domain-coupled-city/releases/tag/v2026.12.23.1),
 and no peer review is implied. The historical pilot receipt records the pilot state before publication
 preparation; the current receipt is regenerated from the same committed evidence and code during
 the manuscript build. All findings remain bounded by the synthetic two-route electric bus

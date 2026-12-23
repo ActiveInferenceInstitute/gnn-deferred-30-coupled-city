@@ -1,6 +1,6 @@
 # The city as coupled infrastructure pilot
 
-Local exploratory two-system co-simulation for Deferred Study 30: pinned CityLearn 2021 two-building community energy and a Study 09-derived electric bus depot. No remote write or public release occurred.
+Local exploratory two-system co-simulation for GNN Research Study 30: pinned CityLearn 2021 two-building community energy and a Study 09-derived electric bus depot. No remote write or public release occurred.
 
 ## Gate checks
 

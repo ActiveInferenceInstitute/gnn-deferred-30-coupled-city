@@ -100,7 +100,7 @@
       }
     }
   },
-  "study": "Deferred Study 30: The city as coupled infrastructure",
+  "study": "GNN Research Study 30: The city as coupled infrastructure",
   "transit09_adapter": {
     "arrival_multiplier_24h": [
       0.0,
