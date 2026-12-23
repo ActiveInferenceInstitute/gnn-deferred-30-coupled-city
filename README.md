@@ -40,7 +40,7 @@ PYTHON=python3.15 sh run.sh paper   # requires TEMPLATE_ROOT pinned Template che
 `sh run.sh check` runs the 15 pilot tests plus publication checks. `sh run.sh verify` checks the
 evidence manifest and replays all five evidence files byte-for-byte. `sh run.sh evidence` verifies
 committed evidence and source manifest hashes quickly without rewriting evidence. Tracked
-artifacts are `paper/gnn-deferred-30-coupled-city.pdf`, `paper/gnn-deferred-30-coupled-city.html` and `paper/receipt.json`.
+artifacts are `paper/gnn-domain-coupled-city.pdf`, `paper/gnn-domain-coupled-city.html` and `paper/receipt.json`.
 
 ## Scope and boundary
 

@@ -88,7 +88,7 @@
     "pilot_gate_satisfied": true
   },
   "id": "30",
-  "name": "gnn-deferred-30-coupled-city",
+  "name": "gnn-domain-coupled-city",
   "promotion_gate": {
     "both_component_gates_locally_present": true,
     "citywide_or_deployment_claims": "deferred",
