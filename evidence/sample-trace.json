@@ -1,0 +1,6923 @@
+{
+  "clock_hours": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23
+  ],
+  "note": "Full-truth evaluator documentation trace for one day; policies saw only their own observations and any messages declared for their variant.",
+  "sample_day": 217,
+  "sample_year": 2,
+  "schema": "coupled-city-sample-trace/v1",
+  "units": "kWh electric per hour step; kW hourly average; queues in passengers; passenger-hours cumulative",
+  "variants": {
+    "centralized-full-info": {
+      "family": "centralized",
+      "link_configuration": {
+        "delay_hours": 0,
+        "e_to_t": true,
+        "t_to_e": true
+      },
+      "messages": [],
+      "metrics": {
+        "battery_spill_kwh": 0.0,
+        "demand_passengers_A": 140.0,
+        "demand_passengers_B": 106.0,
+        "demand_passengers_total": 246.0,
+        "energy_balance_max_error": 0.0,
+        "energy_cost_eur": 891.731236565,
+        "grid_import_kwh": 4789.359655,
+        "max_chargers_used": 3.0,
+        "messages_delivered": 0.0,
+        "missed_trips_A": 0.0,
+        "missed_trips_B": 0.0,
+        "missed_trips_total": 0.0,
+        "peak_kw": 330.601317709,
+        "served_passengers_A": 140.0,
+        "served_passengers_B": 106.0,
+        "served_passengers_total": 246.0,
+        "unresolved_passengers_A": 0.0,
+        "unresolved_passengers_B": 0.0,
+        "unresolved_passengers_total": 0.0,
+        "waiting_minutes_per_passenger_A": 0.0,
+        "waiting_minutes_per_passenger_B": 0.0,
+        "waiting_person_hours_A": 0.0,
+        "waiting_person_hours_B": 0.0,
+        "waiting_person_hours_total": 0.0
+      },
+      "trace": [
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 15.830726,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 42.75,
+            "A1": 42.75,
+            "A2": 0.0,
+            "B0": 42.75,
+            "B1": 0.0,
+            "B2": 0.0
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 150.830726,
+          "headroom_message_kw": null,
+          "hour": 0,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 15.892889,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 85.5,
+            "A1": 85.5,
+            "A2": 0.0,
+            "B0": 85.5,
+            "B1": 0.0,
+            "B2": 0.0
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 150.892889,
+          "headroom_message_kw": null,
+          "hour": 1,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 21.375906,
+          "bus_charge_kw": 77.368421,
+          "buses_soc_kwh": {
+            "A0": 110.0,
+            "A1": 110.0,
+            "A2": 0.0,
+            "B0": 110.0,
+            "B1": 0.0,
+            "B2": 0.0
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 98.744327,
+          "headroom_message_kw": null,
+          "hour": 2,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 23.408139,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 110.0,
+            "A1": 110.0,
+            "A2": 42.75,
+            "B0": 110.0,
+            "B1": 42.75,
+            "B2": 42.75
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 158.408139,
+          "headroom_message_kw": null,
+          "hour": 3,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 47.902208,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 110.0,
+            "A1": 110.0,
+            "A2": 85.5,
+            "B0": 110.0,
+            "B1": 85.5,
+            "B2": 85.5
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 182.902208,
+          "headroom_message_kw": null,
+          "hour": 4,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 90.669616,
+          "bus_charge_kw": 77.368421,
+          "buses_soc_kwh": {
+            "A0": 110.0,
+            "A1": 110.0,
+            "A2": 110.0,
+            "B0": 110.0,
+            "B1": 110.0,
+            "B2": 110.0
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 168.038037,
+          "headroom_message_kw": null,
+          "hour": 5,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 113.773571,
+          "bus_charge_kw": 0.0,
+          "buses_soc_kwh": {
+            "A0": 54.3367,
+            "A1": 110.0,
+            "A2": 110.0,
+            "B0": 44.2161,
+            "B1": 110.0,
+            "B2": 110.0
+          },
+          "chargers_used": 0,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 107.205527,
+          "headroom_message_kw": null,
+          "hour": 6,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 6.568044,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 175.247995,
+          "bus_charge_kw": 90.0,
+          "buses_soc_kwh": {
+            "A0": 97.0867,
+            "A1": 53.8252,
+            "A2": 110.0,
+            "B0": 86.9661,
+            "B1": 43.6116,
+            "B2": 110.0
+          },
+          "chargers_used": 2,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 243.403915,
+          "headroom_message_kw": null,
+          "hour": 7,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 21.84408,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 192.44694,
+          "bus_charge_kw": 82.839158,
+          "buses_soc_kwh": {
+            "A0": 110.0,
+            "A1": 96.5752,
+            "A2": 53.284,
+            "B0": 110.0,
+            "B1": 43.6116,
+            "B2": 42.972
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 233.992178,
+          "headroom_message_kw": null,
+          "hour": 8,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 41.29392,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 211.170252,
+          "bus_charge_kw": 104.131368,
+          "buses_soc_kwh": {
+            "A0": 52.8583,
+            "A1": 110.0,
+            "A2": 96.034,
+            "B0": 42.4689,
+            "B1": 86.3616,
+            "B2": 42.972
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 257.21142,
+          "headroom_message_kw": null,
+          "hour": 9,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 58.0902,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 236.115386,
+          "bus_charge_kw": 104.701053,
+          "buses_soc_kwh": {
+            "A0": 95.6083,
+            "A1": 52.6207,
+            "A2": 110.0,
+            "B0": 42.4689,
+            "B1": 18.5497,
+            "B2": 85.722
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 269.829958,
+          "headroom_message_kw": null,
+          "hour": 10,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 70.98648,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 233.392392,
+          "bus_charge_kw": 105.149158,
+          "buses_soc_kwh": {
+            "A0": 110.0,
+            "A1": 52.6207,
+            "A2": 52.4557,
+            "B0": 85.2189,
+            "B1": 61.2997,
+            "B2": 17.7151
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 260.54023,
+          "headroom_message_kw": null,
+          "hour": 11,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 78.00132,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 246.204775,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 52.2907,
+            "A1": 95.3707,
+            "A2": 52.4557,
+            "B0": 17.017,
+            "B1": 104.0497,
+            "B2": 60.4651
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 300.847015,
+          "headroom_message_kw": null,
+          "hour": 12,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 80.35776,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 235.501464,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 52.2907,
+            "A1": 37.5789,
+            "A2": 95.2057,
+            "B0": 59.767,
+            "B1": 35.7503,
+            "B2": 103.2151
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 295.099224,
+          "headroom_message_kw": null,
+          "hour": 13,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 75.40224,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 231.771061,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 95.0407,
+            "A1": 80.3289,
+            "A2": 37.3182,
+            "B0": 102.517,
+            "B1": 35.7503,
+            "B2": 34.8026
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 300.032701,
+          "headroom_message_kw": null,
+          "hour": 14,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 66.73836,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 227.829501,
+          "bus_charge_kw": 121.232737,
+          "buses_soc_kwh": {
+            "A0": 37.371,
+            "A1": 110.0,
+            "A2": 80.0682,
+            "B0": 34.3619,
+            "B1": 78.5003,
+            "B2": 34.8026
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 330.601318,
+          "headroom_message_kw": null,
+          "hour": 15,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 18.46092,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 174.212751,
+          "bus_charge_kw": 121.507158,
+          "buses_soc_kwh": {
+            "A0": 80.121,
+            "A1": 53.2543,
+            "A2": 110.0,
+            "B0": 34.3619,
+            "B1": 11.4372,
+            "B2": 77.5526
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 279.674709,
+          "headroom_message_kw": null,
+          "hour": 16,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 16.0452,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 125.060833,
+          "bus_charge_kw": 121.451579,
+          "buses_soc_kwh": {
+            "A0": 110.0,
+            "A1": 53.2543,
+            "A2": 53.9209,
+            "B0": 77.1119,
+            "B1": 54.1872,
+            "B2": 11.2773
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 235.959888,
+          "headroom_message_kw": null,
+          "hour": 17,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.3,
+          "pv_kwh": 10.552524,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 109.717205,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 54.1453,
+            "A1": 96.0043,
+            "A2": 53.9209,
+            "B0": 11.1018,
+            "B1": 96.9372,
+            "B2": 54.0273
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 243.334169,
+          "headroom_message_kw": null,
+          "hour": 18,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.3,
+          "pv_kwh": 1.383036,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 108.722788,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 54.1453,
+            "A1": 40.3377,
+            "A2": 96.6709,
+            "B0": 53.8518,
+            "B1": 31.1494,
+            "B2": 96.7773
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 243.722788,
+          "headroom_message_kw": null,
+          "hour": 19,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.3,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 104.342506,
+          "bus_charge_kw": 90.0,
+          "buses_soc_kwh": {
+            "A0": 96.8953,
+            "A1": 40.3377,
+            "A2": 40.9119,
+            "B0": 96.6018,
+            "B1": 31.1494,
+            "B2": 30.8803
+          },
+          "chargers_used": 2,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 194.342506,
+          "headroom_message_kw": null,
+          "hour": 20,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.3,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 38.123938,
+          "bus_charge_kw": 0.0,
+          "buses_soc_kwh": {
+            "A0": 41.4069,
+            "A1": 40.3377,
+            "A2": 40.9119,
+            "B0": 31.0246,
+            "B1": 31.1494,
+            "B2": 30.8803
+          },
+          "chargers_used": 0,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 38.123938,
+          "headroom_message_kw": null,
+          "hour": 21,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.3,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 30.271074,
+          "bus_charge_kw": 0.0,
+          "buses_soc_kwh": {
+            "A0": 41.4069,
+            "A1": 40.3377,
+            "A2": 40.9119,
+            "B0": 31.0246,
+            "B1": 31.1494,
+            "B2": 30.8803
+          },
+          "chargers_used": 0,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 30.271074,
+          "headroom_message_kw": null,
+          "hour": 22,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 15.350773,
+          "bus_charge_kw": 0.0,
+          "buses_soc_kwh": {
+            "A0": 41.4069,
+            "A1": 40.3377,
+            "A2": 40.9119,
+            "B0": 31.0246,
+            "B1": 31.1494,
+            "B2": 30.8803
+          },
+          "chargers_used": 0,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 15.350773,
+          "headroom_message_kw": null,
+          "hour": 23,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        }
+      ]
+    },
+    "routed-both-delay0": {
+      "family": "routed",
+      "link_configuration": {
+        "delay_hours": 0,
+        "e_to_t": true,
+        "t_to_e": true
+      },
+      "messages": [
+        {
+          "issued_hour": 0,
+          "link": "energy->transit",
+          "payload_headroom_kw": 104.169274,
+          "received_hour": 0
+        },
+        {
+          "issued_hour": 0,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 135.0,
+          "received_hour": 0
+        },
+        {
+          "issued_hour": 1,
+          "link": "energy->transit",
+          "payload_headroom_kw": 104.107111,
+          "received_hour": 1
+        },
+        {
+          "issued_hour": 1,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 135.0,
+          "received_hour": 1
+        },
+        {
+          "issued_hour": 2,
+          "link": "energy->transit",
+          "payload_headroom_kw": 98.624094,
+          "received_hour": 2
+        },
+        {
+          "issued_hour": 2,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 77.368421,
+          "received_hour": 2
+        },
+        {
+          "issued_hour": 3,
+          "link": "energy->transit",
+          "payload_headroom_kw": 96.591861,
+          "received_hour": 3
+        },
+        {
+          "issued_hour": 3,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 135.0,
+          "received_hour": 3
+        },
+        {
+          "issued_hour": 4,
+          "link": "energy->transit",
+          "payload_headroom_kw": 72.097792,
+          "received_hour": 4
+        },
+        {
+          "issued_hour": 4,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 135.0,
+          "received_hour": 4
+        },
+        {
+          "issued_hour": 5,
+          "link": "energy->transit",
+          "payload_headroom_kw": 29.330384,
+          "received_hour": 5
+        },
+        {
+          "issued_hour": 5,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 0.0,
+          "received_hour": 5
+        },
+        {
+          "issued_hour": 6,
+          "link": "energy->transit",
+          "payload_headroom_kw": 12.794473,
+          "received_hour": 6
+        },
+        {
+          "issued_hour": 6,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 0.0,
+          "received_hour": 6
+        },
+        {
+          "issued_hour": 7,
+          "link": "energy->transit",
+          "payload_headroom_kw": -33.403915,
+          "received_hour": 7
+        },
+        {
+          "issued_hour": 7,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 0.0,
+          "received_hour": 7
+        },
+        {
+          "issued_hour": 8,
+          "link": "energy->transit",
+          "payload_headroom_kw": -31.15302,
+          "received_hour": 8
+        },
+        {
+          "issued_hour": 8,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 135.0,
+          "received_hour": 8
+        },
+        {
+          "issued_hour": 9,
+          "link": "energy->transit",
+          "payload_headroom_kw": -33.080052,
+          "received_hour": 9
+        },
+        {
+          "issued_hour": 9,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 135.0,
+          "received_hour": 9
+        },
+        {
+          "issued_hour": 10,
+          "link": "energy->transit",
+          "payload_headroom_kw": -45.128906,
+          "received_hour": 10
+        },
+        {
+          "issued_hour": 10,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 135.0,
+          "received_hour": 10
+        },
+        {
+          "issued_hour": 11,
+          "link": "energy->transit",
+          "payload_headroom_kw": -35.391072,
+          "received_hour": 11
+        },
+        {
+          "issued_hour": 11,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 90.0,
+          "received_hour": 11
+        },
+        {
+          "issued_hour": 12,
+          "link": "energy->transit",
+          "payload_headroom_kw": -45.847015,
+          "received_hour": 12
+        },
+        {
+          "issued_hour": 12,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 135.0,
+          "received_hour": 12
+        },
+        {
+          "issued_hour": 13,
+          "link": "energy->transit",
+          "payload_headroom_kw": -40.099224,
+          "received_hour": 13
+        },
+        {
+          "issued_hour": 13,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 90.0,
+          "received_hour": 13
+        },
+        {
+          "issued_hour": 14,
+          "link": "energy->transit",
+          "payload_headroom_kw": -45.032701,
+          "received_hour": 14
+        },
+        {
+          "issued_hour": 14,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 135.0,
+          "received_hour": 14
+        },
+        {
+          "issued_hour": 15,
+          "link": "energy->transit",
+          "payload_headroom_kw": -89.368581,
+          "received_hour": 15
+        },
+        {
+          "issued_hour": 15,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 135.0,
+          "received_hour": 15
+        },
+        {
+          "issued_hour": 16,
+          "link": "energy->transit",
+          "payload_headroom_kw": -38.167551,
+          "received_hour": 16
+        },
+        {
+          "issued_hour": 16,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 135.0,
+          "received_hour": 16
+        },
+        {
+          "issued_hour": 17,
+          "link": "energy->transit",
+          "payload_headroom_kw": 5.491691,
+          "received_hour": 17
+        },
+        {
+          "issued_hour": 17,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 135.0,
+          "received_hour": 17
+        },
+        {
+          "issued_hour": 18,
+          "link": "energy->transit",
+          "payload_headroom_kw": 11.665831,
+          "received_hour": 18
+        },
+        {
+          "issued_hour": 18,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 90.0,
+          "received_hour": 18
+        },
+        {
+          "issued_hour": 19,
+          "link": "energy->transit",
+          "payload_headroom_kw": 11.277212,
+          "received_hour": 19
+        },
+        {
+          "issued_hour": 19,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 90.0,
+          "received_hour": 19
+        },
+        {
+          "issued_hour": 20,
+          "link": "energy->transit",
+          "payload_headroom_kw": 15.657494,
+          "received_hour": 20
+        },
+        {
+          "issued_hour": 20,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 90.0,
+          "received_hour": 20
+        },
+        {
+          "issued_hour": 21,
+          "link": "energy->transit",
+          "payload_headroom_kw": 81.876062,
+          "received_hour": 21
+        },
+        {
+          "issued_hour": 21,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 0.0,
+          "received_hour": 21
+        },
+        {
+          "issued_hour": 22,
+          "link": "energy->transit",
+          "payload_headroom_kw": 89.728926,
+          "received_hour": 22
+        },
+        {
+          "issued_hour": 22,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 0.0,
+          "received_hour": 22
+        },
+        {
+          "issued_hour": 23,
+          "link": "energy->transit",
+          "payload_headroom_kw": 104.649227,
+          "received_hour": 23
+        },
+        {
+          "issued_hour": 23,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 0.0,
+          "received_hour": 23
+        }
+      ],
+      "metrics": {
+        "battery_spill_kwh": 0.0,
+        "demand_passengers_A": 140.0,
+        "demand_passengers_B": 106.0,
+        "demand_passengers_total": 246.0,
+        "energy_balance_max_error": 0.0,
+        "energy_cost_eur": 859.338007092,
+        "grid_import_kwh": 4625.979023421,
+        "max_chargers_used": 3.0,
+        "messages_delivered": 48.0,
+        "missed_trips_A": 0.0,
+        "missed_trips_B": 1.0,
+        "missed_trips_total": 1.0,
+        "peak_kw": 344.368580867,
+        "served_passengers_A": 140.0,
+        "served_passengers_B": 106.0,
+        "served_passengers_total": 246.0,
+        "unresolved_passengers_A": 0.0,
+        "unresolved_passengers_B": 0.0,
+        "unresolved_passengers_total": 0.0,
+        "waiting_minutes_per_passenger_A": 0.0,
+        "waiting_minutes_per_passenger_B": 4.528301887,
+        "waiting_person_hours_A": 0.0,
+        "waiting_person_hours_B": 8.0,
+        "waiting_person_hours_total": 8.0
+      },
+      "trace": [
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 15.830726,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 42.75,
+            "A1": 42.75,
+            "A2": 0.0,
+            "B0": 42.75,
+            "B1": 0.0,
+            "B2": 0.0
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 150.830726,
+          "headroom_message_kw": 104.169274,
+          "hour": 0,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 135.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 15.892889,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 85.5,
+            "A1": 85.5,
+            "A2": 0.0,
+            "B0": 85.5,
+            "B1": 0.0,
+            "B2": 0.0
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 150.892889,
+          "headroom_message_kw": 104.107111,
+          "hour": 1,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 135.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 21.375906,
+          "bus_charge_kw": 77.368421,
+          "buses_soc_kwh": {
+            "A0": 110.0,
+            "A1": 110.0,
+            "A2": 0.0,
+            "B0": 110.0,
+            "B1": 0.0,
+            "B2": 0.0
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 98.744327,
+          "headroom_message_kw": 98.624094,
+          "hour": 2,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 77.368421,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 23.408139,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 110.0,
+            "A1": 110.0,
+            "A2": 42.75,
+            "B0": 110.0,
+            "B1": 42.75,
+            "B2": 42.75
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 158.408139,
+          "headroom_message_kw": 96.591861,
+          "hour": 3,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 135.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 47.902208,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 110.0,
+            "A1": 110.0,
+            "A2": 85.5,
+            "B0": 110.0,
+            "B1": 85.5,
+            "B2": 85.5
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 182.902208,
+          "headroom_message_kw": 72.097792,
+          "hour": 4,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 135.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 90.669616,
+          "bus_charge_kw": 0.0,
+          "buses_soc_kwh": {
+            "A0": 110.0,
+            "A1": 110.0,
+            "A2": 85.5,
+            "B0": 110.0,
+            "B1": 85.5,
+            "B2": 85.5
+          },
+          "chargers_used": 0,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 90.669616,
+          "headroom_message_kw": 29.330384,
+          "hour": 5,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 0.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 113.773571,
+          "bus_charge_kw": 0.0,
+          "buses_soc_kwh": {
+            "A0": 54.3367,
+            "A1": 110.0,
+            "A2": 85.5,
+            "B0": 44.2161,
+            "B1": 85.5,
+            "B2": 85.5
+          },
+          "chargers_used": 0,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 107.205527,
+          "headroom_message_kw": 12.794473,
+          "hour": 6,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 6.568044,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 0.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 175.247995,
+          "bus_charge_kw": 0.0,
+          "buses_soc_kwh": {
+            "A0": 54.3367,
+            "A1": 53.8252,
+            "A2": 85.5,
+            "B0": 44.2161,
+            "B1": 19.1116,
+            "B2": 85.5
+          },
+          "chargers_used": 0,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 153.403915,
+          "headroom_message_kw": -33.403915,
+          "hour": 7,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 21.84408,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 0.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 192.44694,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 97.0867,
+            "A1": 53.8252,
+            "A2": 28.784,
+            "B0": 86.9661,
+            "B1": 61.8616,
+            "B2": 18.472
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 286.15302,
+          "headroom_message_kw": -31.15302,
+          "hour": 8,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 41.29392,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 135.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 211.170252,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 39.945,
+            "A1": 96.5752,
+            "A2": 28.784,
+            "B0": 19.435,
+            "B1": 104.6116,
+            "B2": 61.222
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 288.080052,
+          "headroom_message_kw": -33.080052,
+          "hour": 9,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 58.0902,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 135.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 236.115386,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 39.945,
+            "A1": 39.1959,
+            "A2": 71.534,
+            "B0": 62.185,
+            "B1": 36.7997,
+            "B2": 103.972
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 300.128906,
+          "headroom_message_kw": -45.128906,
+          "hour": 10,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 70.98648,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 135.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 233.392392,
+          "bus_charge_kw": 90.0,
+          "buses_soc_kwh": {
+            "A0": 82.695,
+            "A1": 39.1959,
+            "A2": 13.9897,
+            "B0": 104.935,
+            "B1": 36.7997,
+            "B2": 35.9651
+          },
+          "chargers_used": 2,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 245.391072,
+          "headroom_message_kw": -35.391072,
+          "hour": 11,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 78.00132,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 90.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 246.204775,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 24.9857,
+            "A1": 81.9459,
+            "A2": 56.7397,
+            "B0": 36.7331,
+            "B1": 79.5497,
+            "B2": 35.9651
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 300.847015,
+          "headroom_message_kw": -45.847015,
+          "hour": 12,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 80.35776,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 135.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 235.501464,
+          "bus_charge_kw": 90.0,
+          "buses_soc_kwh": {
+            "A0": 24.9857,
+            "A1": 24.1541,
+            "A2": 99.4897,
+            "B0": 36.7331,
+            "B1": 11.2503,
+            "B2": 78.7151
+          },
+          "chargers_used": 2,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 250.099224,
+          "headroom_message_kw": -40.099224,
+          "hour": 13,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 75.40224,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 90.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 231.771061,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 67.7357,
+            "A1": 24.1541,
+            "A2": 41.6022,
+            "B0": 79.4831,
+            "B1": 54.0003,
+            "B2": 10.3026
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 300.032701,
+          "headroom_message_kw": -45.032701,
+          "hour": 14,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 66.73836,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 135.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 227.829501,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 10.066,
+            "A1": 66.9041,
+            "A2": 41.6022,
+            "B0": 11.328,
+            "B1": 96.7503,
+            "B2": 53.0526
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 344.368581,
+          "headroom_message_kw": -89.368581,
+          "hour": 15,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 18.46092,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 135.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 174.212751,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 52.816,
+            "A1": 10.1584,
+            "A2": 84.3522,
+            "B0": 11.328,
+            "B1": 29.6872,
+            "B2": 95.8026
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 293.167551,
+          "headroom_message_kw": -38.167551,
+          "hour": 16,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 16.0452,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 135.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 125.060833,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 95.566,
+            "A1": 52.9084,
+            "A2": 28.2731,
+            "B0": 54.078,
+            "B1": 29.6872,
+            "B2": 29.5273
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 249.508309,
+          "headroom_message_kw": 5.491691,
+          "hour": 17,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.3,
+          "pv_kwh": 10.552524,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 135.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 109.717205,
+          "bus_charge_kw": 90.0,
+          "buses_soc_kwh": {
+            "A0": 39.7113,
+            "A1": 95.6584,
+            "A2": 28.2731,
+            "B0": 54.078,
+            "B1": 72.4372,
+            "B2": 29.5273
+          },
+          "chargers_used": 2,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 198.334169,
+          "headroom_message_kw": 11.665831,
+          "hour": 18,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 1
+          },
+          "price_eur_per_kwh": 0.3,
+          "pv_kwh": 1.383036,
+          "queues": {
+            "A": 0,
+            "B": 8
+          },
+          "transit_message_bus_kw": 90.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 8
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 108.722788,
+          "bus_charge_kw": 90.0,
+          "buses_soc_kwh": {
+            "A0": 39.7113,
+            "A1": 39.9918,
+            "A2": 71.0231,
+            "B0": 54.078,
+            "B1": 6.6494,
+            "B2": 72.2773
+          },
+          "chargers_used": 2,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 198.722788,
+          "headroom_message_kw": 11.277212,
+          "hour": 19,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 1
+          },
+          "price_eur_per_kwh": 0.3,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 90.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 8
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 104.342506,
+          "bus_charge_kw": 90.0,
+          "buses_soc_kwh": {
+            "A0": 82.4613,
+            "A1": 39.9918,
+            "A2": 15.2641,
+            "B0": 96.828,
+            "B1": 6.6494,
+            "B2": 6.3803
+          },
+          "chargers_used": 2,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 194.342506,
+          "headroom_message_kw": 15.657494,
+          "hour": 20,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 1
+          },
+          "price_eur_per_kwh": 0.3,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 90.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 8
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 38.123938,
+          "bus_charge_kw": 0.0,
+          "buses_soc_kwh": {
+            "A0": 26.9729,
+            "A1": 39.9918,
+            "A2": 15.2641,
+            "B0": 31.2508,
+            "B1": 6.6494,
+            "B2": 6.3803
+          },
+          "chargers_used": 0,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 38.123938,
+          "headroom_message_kw": 81.876062,
+          "hour": 21,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 1
+          },
+          "price_eur_per_kwh": 0.3,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 0.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 8
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 30.271074,
+          "bus_charge_kw": 0.0,
+          "buses_soc_kwh": {
+            "A0": 26.9729,
+            "A1": 39.9918,
+            "A2": 15.2641,
+            "B0": 31.2508,
+            "B1": 6.6494,
+            "B2": 6.3803
+          },
+          "chargers_used": 0,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 30.271074,
+          "headroom_message_kw": 89.728926,
+          "hour": 22,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 1
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 0.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 8
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 15.350773,
+          "bus_charge_kw": 0.0,
+          "buses_soc_kwh": {
+            "A0": 26.9729,
+            "A1": 39.9918,
+            "A2": 15.2641,
+            "B0": 31.2508,
+            "B1": 6.6494,
+            "B2": 6.3803
+          },
+          "chargers_used": 0,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 15.350773,
+          "headroom_message_kw": 104.649227,
+          "hour": 23,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 1
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 0.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 8
+          }
+        }
+      ]
+    },
+    "routed-both-delay2": {
+      "family": "routed",
+      "link_configuration": {
+        "delay_hours": 2,
+        "e_to_t": true,
+        "t_to_e": true
+      },
+      "messages": [
+        {
+          "issued_hour": 0,
+          "link": "energy->transit",
+          "payload_headroom_kw": 104.169274,
+          "received_hour": 2
+        },
+        {
+          "issued_hour": 0,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 0.0,
+          "received_hour": 2
+        },
+        {
+          "issued_hour": 1,
+          "link": "energy->transit",
+          "payload_headroom_kw": 104.107111,
+          "received_hour": 3
+        },
+        {
+          "issued_hour": 1,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 0.0,
+          "received_hour": 3
+        },
+        {
+          "issued_hour": 2,
+          "link": "energy->transit",
+          "payload_headroom_kw": 98.624094,
+          "received_hour": 4
+        },
+        {
+          "issued_hour": 2,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 135.0,
+          "received_hour": 4
+        },
+        {
+          "issued_hour": 3,
+          "link": "energy->transit",
+          "payload_headroom_kw": 96.591861,
+          "received_hour": 5
+        },
+        {
+          "issued_hour": 3,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 135.0,
+          "received_hour": 5
+        },
+        {
+          "issued_hour": 4,
+          "link": "energy->transit",
+          "payload_headroom_kw": 72.097792,
+          "received_hour": 6
+        },
+        {
+          "issued_hour": 4,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 77.368421,
+          "received_hour": 6
+        },
+        {
+          "issued_hour": 5,
+          "link": "energy->transit",
+          "payload_headroom_kw": 29.330384,
+          "received_hour": 7
+        },
+        {
+          "issued_hour": 5,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 135.0,
+          "received_hour": 7
+        },
+        {
+          "issued_hour": 6,
+          "link": "energy->transit",
+          "payload_headroom_kw": 12.794473,
+          "received_hour": 8
+        },
+        {
+          "issued_hour": 6,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 135.0,
+          "received_hour": 8
+        },
+        {
+          "issued_hour": 7,
+          "link": "energy->transit",
+          "payload_headroom_kw": -33.403915,
+          "received_hour": 9
+        },
+        {
+          "issued_hour": 7,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 0.0,
+          "received_hour": 9
+        },
+        {
+          "issued_hour": 8,
+          "link": "energy->transit",
+          "payload_headroom_kw": -31.15302,
+          "received_hour": 10
+        },
+        {
+          "issued_hour": 8,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 135.0,
+          "received_hour": 10
+        },
+        {
+          "issued_hour": 9,
+          "link": "energy->transit",
+          "payload_headroom_kw": -33.080052,
+          "received_hour": 11
+        },
+        {
+          "issued_hour": 9,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 135.0,
+          "received_hour": 11
+        },
+        {
+          "issued_hour": 10,
+          "link": "energy->transit",
+          "payload_headroom_kw": -45.128906,
+          "received_hour": 12
+        },
+        {
+          "issued_hour": 10,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 135.0,
+          "received_hour": 12
+        },
+        {
+          "issued_hour": 11,
+          "link": "energy->transit",
+          "payload_headroom_kw": -35.391072,
+          "received_hour": 13
+        },
+        {
+          "issued_hour": 11,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 90.0,
+          "received_hour": 13
+        },
+        {
+          "issued_hour": 12,
+          "link": "energy->transit",
+          "payload_headroom_kw": -45.847015,
+          "received_hour": 14
+        },
+        {
+          "issued_hour": 12,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 135.0,
+          "received_hour": 14
+        },
+        {
+          "issued_hour": 13,
+          "link": "energy->transit",
+          "payload_headroom_kw": -40.099224,
+          "received_hour": 15
+        },
+        {
+          "issued_hour": 13,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 90.0,
+          "received_hour": 15
+        },
+        {
+          "issued_hour": 14,
+          "link": "energy->transit",
+          "payload_headroom_kw": -45.032701,
+          "received_hour": 16
+        },
+        {
+          "issued_hour": 14,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 135.0,
+          "received_hour": 16
+        },
+        {
+          "issued_hour": 15,
+          "link": "energy->transit",
+          "payload_headroom_kw": -89.368581,
+          "received_hour": 17
+        },
+        {
+          "issued_hour": 15,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 135.0,
+          "received_hour": 17
+        },
+        {
+          "issued_hour": 16,
+          "link": "energy->transit",
+          "payload_headroom_kw": -38.167551,
+          "received_hour": 18
+        },
+        {
+          "issued_hour": 16,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 135.0,
+          "received_hour": 18
+        },
+        {
+          "issued_hour": 17,
+          "link": "energy->transit",
+          "payload_headroom_kw": 5.491691,
+          "received_hour": 19
+        },
+        {
+          "issued_hour": 17,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 135.0,
+          "received_hour": 19
+        },
+        {
+          "issued_hour": 18,
+          "link": "energy->transit",
+          "payload_headroom_kw": 11.665831,
+          "received_hour": 20
+        },
+        {
+          "issued_hour": 18,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 90.0,
+          "received_hour": 20
+        },
+        {
+          "issued_hour": 19,
+          "link": "energy->transit",
+          "payload_headroom_kw": 11.277212,
+          "received_hour": 21
+        },
+        {
+          "issued_hour": 19,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 90.0,
+          "received_hour": 21
+        },
+        {
+          "issued_hour": 20,
+          "link": "energy->transit",
+          "payload_headroom_kw": 15.657494,
+          "received_hour": 22
+        },
+        {
+          "issued_hour": 20,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 90.0,
+          "received_hour": 22
+        },
+        {
+          "issued_hour": 21,
+          "link": "energy->transit",
+          "payload_headroom_kw": 81.876062,
+          "received_hour": 23
+        },
+        {
+          "issued_hour": 21,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 0.0,
+          "received_hour": 23
+        }
+      ],
+      "metrics": {
+        "battery_spill_kwh": 0.0,
+        "demand_passengers_A": 140.0,
+        "demand_passengers_B": 106.0,
+        "demand_passengers_total": 246.0,
+        "energy_balance_max_error": 0.0,
+        "energy_cost_eur": 859.338007092,
+        "grid_import_kwh": 4625.979023421,
+        "max_chargers_used": 3.0,
+        "messages_delivered": 44.0,
+        "missed_trips_A": 0.0,
+        "missed_trips_B": 1.0,
+        "missed_trips_total": 1.0,
+        "peak_kw": 344.368580867,
+        "served_passengers_A": 140.0,
+        "served_passengers_B": 106.0,
+        "served_passengers_total": 246.0,
+        "unresolved_passengers_A": 0.0,
+        "unresolved_passengers_B": 0.0,
+        "unresolved_passengers_total": 0.0,
+        "waiting_minutes_per_passenger_A": 0.0,
+        "waiting_minutes_per_passenger_B": 4.528301887,
+        "waiting_person_hours_A": 0.0,
+        "waiting_person_hours_B": 8.0,
+        "waiting_person_hours_total": 8.0
+      },
+      "trace": [
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 15.830726,
+          "bus_charge_kw": 0.0,
+          "buses_soc_kwh": {
+            "A0": 0.0,
+            "A1": 0.0,
+            "A2": 0.0,
+            "B0": 0.0,
+            "B1": 0.0,
+            "B2": 0.0
+          },
+          "chargers_used": 0,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 15.830726,
+          "headroom_message_kw": null,
+          "hour": 0,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 15.892889,
+          "bus_charge_kw": 0.0,
+          "buses_soc_kwh": {
+            "A0": 0.0,
+            "A1": 0.0,
+            "A2": 0.0,
+            "B0": 0.0,
+            "B1": 0.0,
+            "B2": 0.0
+          },
+          "chargers_used": 0,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 15.892889,
+          "headroom_message_kw": null,
+          "hour": 1,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 21.375906,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 42.75,
+            "A1": 42.75,
+            "A2": 0.0,
+            "B0": 42.75,
+            "B1": 0.0,
+            "B2": 0.0
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 156.375906,
+          "headroom_message_kw": 104.169274,
+          "hour": 2,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 0.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 23.408139,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 85.5,
+            "A1": 85.5,
+            "A2": 0.0,
+            "B0": 85.5,
+            "B1": 0.0,
+            "B2": 0.0
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 158.408139,
+          "headroom_message_kw": 104.107111,
+          "hour": 3,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 0.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 47.902208,
+          "bus_charge_kw": 77.368421,
+          "buses_soc_kwh": {
+            "A0": 110.0,
+            "A1": 110.0,
+            "A2": 0.0,
+            "B0": 110.0,
+            "B1": 0.0,
+            "B2": 0.0
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 125.270629,
+          "headroom_message_kw": 98.624094,
+          "hour": 4,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 135.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 90.669616,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 110.0,
+            "A1": 110.0,
+            "A2": 42.75,
+            "B0": 110.0,
+            "B1": 42.75,
+            "B2": 42.75
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 225.669616,
+          "headroom_message_kw": 96.591861,
+          "hour": 5,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 135.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 113.773571,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 54.3367,
+            "A1": 110.0,
+            "A2": 85.5,
+            "B0": 44.2161,
+            "B1": 85.5,
+            "B2": 85.5
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 242.205527,
+          "headroom_message_kw": 72.097792,
+          "hour": 6,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 6.568044,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 77.368421,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 175.247995,
+          "bus_charge_kw": 0.0,
+          "buses_soc_kwh": {
+            "A0": 54.3367,
+            "A1": 53.8252,
+            "A2": 85.5,
+            "B0": 44.2161,
+            "B1": 19.1116,
+            "B2": 85.5
+          },
+          "chargers_used": 0,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 153.403915,
+          "headroom_message_kw": 29.330384,
+          "hour": 7,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 21.84408,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 135.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 192.44694,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 97.0867,
+            "A1": 53.8252,
+            "A2": 28.784,
+            "B0": 86.9661,
+            "B1": 61.8616,
+            "B2": 18.472
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 286.15302,
+          "headroom_message_kw": 12.794473,
+          "hour": 8,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 41.29392,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 135.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 211.170252,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 39.945,
+            "A1": 96.5752,
+            "A2": 28.784,
+            "B0": 19.435,
+            "B1": 104.6116,
+            "B2": 61.222
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 288.080052,
+          "headroom_message_kw": -33.403915,
+          "hour": 9,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 58.0902,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 0.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 236.115386,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 39.945,
+            "A1": 39.1959,
+            "A2": 71.534,
+            "B0": 62.185,
+            "B1": 36.7997,
+            "B2": 103.972
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 300.128906,
+          "headroom_message_kw": -31.15302,
+          "hour": 10,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 70.98648,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 135.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 233.392392,
+          "bus_charge_kw": 90.0,
+          "buses_soc_kwh": {
+            "A0": 82.695,
+            "A1": 39.1959,
+            "A2": 13.9897,
+            "B0": 104.935,
+            "B1": 36.7997,
+            "B2": 35.9651
+          },
+          "chargers_used": 2,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 245.391072,
+          "headroom_message_kw": -33.080052,
+          "hour": 11,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 78.00132,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 135.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 246.204775,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 24.9857,
+            "A1": 81.9459,
+            "A2": 56.7397,
+            "B0": 36.7331,
+            "B1": 79.5497,
+            "B2": 35.9651
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 300.847015,
+          "headroom_message_kw": -45.128906,
+          "hour": 12,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 80.35776,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 135.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 235.501464,
+          "bus_charge_kw": 90.0,
+          "buses_soc_kwh": {
+            "A0": 24.9857,
+            "A1": 24.1541,
+            "A2": 99.4897,
+            "B0": 36.7331,
+            "B1": 11.2503,
+            "B2": 78.7151
+          },
+          "chargers_used": 2,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 250.099224,
+          "headroom_message_kw": -35.391072,
+          "hour": 13,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 75.40224,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 90.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 231.771061,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 67.7357,
+            "A1": 24.1541,
+            "A2": 41.6022,
+            "B0": 79.4831,
+            "B1": 54.0003,
+            "B2": 10.3026
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 300.032701,
+          "headroom_message_kw": -45.847015,
+          "hour": 14,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 66.73836,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 135.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 227.829501,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 10.066,
+            "A1": 66.9041,
+            "A2": 41.6022,
+            "B0": 11.328,
+            "B1": 96.7503,
+            "B2": 53.0526
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 344.368581,
+          "headroom_message_kw": -40.099224,
+          "hour": 15,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 18.46092,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 90.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 174.212751,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 52.816,
+            "A1": 10.1584,
+            "A2": 84.3522,
+            "B0": 11.328,
+            "B1": 29.6872,
+            "B2": 95.8026
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 293.167551,
+          "headroom_message_kw": -45.032701,
+          "hour": 16,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 16.0452,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 135.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 125.060833,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 95.566,
+            "A1": 52.9084,
+            "A2": 28.2731,
+            "B0": 54.078,
+            "B1": 29.6872,
+            "B2": 29.5273
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 249.508309,
+          "headroom_message_kw": -89.368581,
+          "hour": 17,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.3,
+          "pv_kwh": 10.552524,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 135.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 109.717205,
+          "bus_charge_kw": 90.0,
+          "buses_soc_kwh": {
+            "A0": 39.7113,
+            "A1": 95.6584,
+            "A2": 28.2731,
+            "B0": 54.078,
+            "B1": 72.4372,
+            "B2": 29.5273
+          },
+          "chargers_used": 2,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 198.334169,
+          "headroom_message_kw": -38.167551,
+          "hour": 18,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 1
+          },
+          "price_eur_per_kwh": 0.3,
+          "pv_kwh": 1.383036,
+          "queues": {
+            "A": 0,
+            "B": 8
+          },
+          "transit_message_bus_kw": 135.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 8
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 108.722788,
+          "bus_charge_kw": 90.0,
+          "buses_soc_kwh": {
+            "A0": 39.7113,
+            "A1": 39.9918,
+            "A2": 71.0231,
+            "B0": 54.078,
+            "B1": 6.6494,
+            "B2": 72.2773
+          },
+          "chargers_used": 2,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 198.722788,
+          "headroom_message_kw": 5.491691,
+          "hour": 19,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 1
+          },
+          "price_eur_per_kwh": 0.3,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 135.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 8
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 104.342506,
+          "bus_charge_kw": 90.0,
+          "buses_soc_kwh": {
+            "A0": 82.4613,
+            "A1": 39.9918,
+            "A2": 15.2641,
+            "B0": 96.828,
+            "B1": 6.6494,
+            "B2": 6.3803
+          },
+          "chargers_used": 2,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 194.342506,
+          "headroom_message_kw": 11.665831,
+          "hour": 20,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 1
+          },
+          "price_eur_per_kwh": 0.3,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 90.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 8
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 38.123938,
+          "bus_charge_kw": 0.0,
+          "buses_soc_kwh": {
+            "A0": 26.9729,
+            "A1": 39.9918,
+            "A2": 15.2641,
+            "B0": 31.2508,
+            "B1": 6.6494,
+            "B2": 6.3803
+          },
+          "chargers_used": 0,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 38.123938,
+          "headroom_message_kw": 11.277212,
+          "hour": 21,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 1
+          },
+          "price_eur_per_kwh": 0.3,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 90.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 8
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 30.271074,
+          "bus_charge_kw": 0.0,
+          "buses_soc_kwh": {
+            "A0": 26.9729,
+            "A1": 39.9918,
+            "A2": 15.2641,
+            "B0": 31.2508,
+            "B1": 6.6494,
+            "B2": 6.3803
+          },
+          "chargers_used": 0,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 30.271074,
+          "headroom_message_kw": 15.657494,
+          "hour": 22,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 1
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 90.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 8
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 15.350773,
+          "bus_charge_kw": 0.0,
+          "buses_soc_kwh": {
+            "A0": 26.9729,
+            "A1": 39.9918,
+            "A2": 15.2641,
+            "B0": 31.2508,
+            "B1": 6.6494,
+            "B2": 6.3803
+          },
+          "chargers_used": 0,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 15.350773,
+          "headroom_message_kw": 81.876062,
+          "hour": 23,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 1
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 0.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 8
+          }
+        }
+      ]
+    },
+    "routed-both-delay4": {
+      "family": "routed",
+      "link_configuration": {
+        "delay_hours": 4,
+        "e_to_t": true,
+        "t_to_e": true
+      },
+      "messages": [
+        {
+          "issued_hour": 0,
+          "link": "energy->transit",
+          "payload_headroom_kw": 104.169274,
+          "received_hour": 4
+        },
+        {
+          "issued_hour": 0,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 0.0,
+          "received_hour": 4
+        },
+        {
+          "issued_hour": 1,
+          "link": "energy->transit",
+          "payload_headroom_kw": 104.107111,
+          "received_hour": 5
+        },
+        {
+          "issued_hour": 1,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 0.0,
+          "received_hour": 5
+        },
+        {
+          "issued_hour": 2,
+          "link": "energy->transit",
+          "payload_headroom_kw": 98.624094,
+          "received_hour": 6
+        },
+        {
+          "issued_hour": 2,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 0.0,
+          "received_hour": 6
+        },
+        {
+          "issued_hour": 3,
+          "link": "energy->transit",
+          "payload_headroom_kw": 96.591861,
+          "received_hour": 7
+        },
+        {
+          "issued_hour": 3,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 0.0,
+          "received_hour": 7
+        },
+        {
+          "issued_hour": 4,
+          "link": "energy->transit",
+          "payload_headroom_kw": 72.097792,
+          "received_hour": 8
+        },
+        {
+          "issued_hour": 4,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 135.0,
+          "received_hour": 8
+        },
+        {
+          "issued_hour": 5,
+          "link": "energy->transit",
+          "payload_headroom_kw": 29.330384,
+          "received_hour": 9
+        },
+        {
+          "issued_hour": 5,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 135.0,
+          "received_hour": 9
+        },
+        {
+          "issued_hour": 6,
+          "link": "energy->transit",
+          "payload_headroom_kw": 12.794473,
+          "received_hour": 10
+        },
+        {
+          "issued_hour": 6,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 135.0,
+          "received_hour": 10
+        },
+        {
+          "issued_hour": 7,
+          "link": "energy->transit",
+          "payload_headroom_kw": -33.403915,
+          "received_hour": 11
+        },
+        {
+          "issued_hour": 7,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 135.0,
+          "received_hour": 11
+        },
+        {
+          "issued_hour": 8,
+          "link": "energy->transit",
+          "payload_headroom_kw": -31.15302,
+          "received_hour": 12
+        },
+        {
+          "issued_hour": 8,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 135.0,
+          "received_hour": 12
+        },
+        {
+          "issued_hour": 9,
+          "link": "energy->transit",
+          "payload_headroom_kw": -33.080052,
+          "received_hour": 13
+        },
+        {
+          "issued_hour": 9,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 90.0,
+          "received_hour": 13
+        },
+        {
+          "issued_hour": 10,
+          "link": "energy->transit",
+          "payload_headroom_kw": -45.128906,
+          "received_hour": 14
+        },
+        {
+          "issued_hour": 10,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 90.0,
+          "received_hour": 14
+        },
+        {
+          "issued_hour": 11,
+          "link": "energy->transit",
+          "payload_headroom_kw": -35.391072,
+          "received_hour": 15
+        },
+        {
+          "issued_hour": 11,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 135.0,
+          "received_hour": 15
+        },
+        {
+          "issued_hour": 12,
+          "link": "energy->transit",
+          "payload_headroom_kw": -45.847015,
+          "received_hour": 16
+        },
+        {
+          "issued_hour": 12,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 135.0,
+          "received_hour": 16
+        },
+        {
+          "issued_hour": 13,
+          "link": "energy->transit",
+          "payload_headroom_kw": -40.099224,
+          "received_hour": 17
+        },
+        {
+          "issued_hour": 13,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 135.0,
+          "received_hour": 17
+        },
+        {
+          "issued_hour": 14,
+          "link": "energy->transit",
+          "payload_headroom_kw": -45.032701,
+          "received_hour": 18
+        },
+        {
+          "issued_hour": 14,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 135.0,
+          "received_hour": 18
+        },
+        {
+          "issued_hour": 15,
+          "link": "energy->transit",
+          "payload_headroom_kw": -89.368581,
+          "received_hour": 19
+        },
+        {
+          "issued_hour": 15,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 90.0,
+          "received_hour": 19
+        },
+        {
+          "issued_hour": 16,
+          "link": "energy->transit",
+          "payload_headroom_kw": -38.167551,
+          "received_hour": 20
+        },
+        {
+          "issued_hour": 16,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 90.0,
+          "received_hour": 20
+        },
+        {
+          "issued_hour": 17,
+          "link": "energy->transit",
+          "payload_headroom_kw": 5.491691,
+          "received_hour": 21
+        },
+        {
+          "issued_hour": 17,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 90.0,
+          "received_hour": 21
+        },
+        {
+          "issued_hour": 18,
+          "link": "energy->transit",
+          "payload_headroom_kw": 11.665831,
+          "received_hour": 22
+        },
+        {
+          "issued_hour": 18,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 90.0,
+          "received_hour": 22
+        },
+        {
+          "issued_hour": 19,
+          "link": "energy->transit",
+          "payload_headroom_kw": 11.277212,
+          "received_hour": 23
+        },
+        {
+          "issued_hour": 19,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 90.0,
+          "received_hour": 23
+        }
+      ],
+      "metrics": {
+        "battery_spill_kwh": 0.0,
+        "demand_passengers_A": 140.0,
+        "demand_passengers_B": 106.0,
+        "demand_passengers_total": 246.0,
+        "energy_balance_max_error": 0.0,
+        "energy_cost_eur": 832.701164986,
+        "grid_import_kwh": 4413.610602369,
+        "max_chargers_used": 3.0,
+        "messages_delivered": 40.0,
+        "missed_trips_A": 0.0,
+        "missed_trips_B": 3.0,
+        "missed_trips_total": 3.0,
+        "peak_kw": 300.847014968,
+        "served_passengers_A": 140.0,
+        "served_passengers_B": 106.0,
+        "served_passengers_total": 246.0,
+        "unresolved_passengers_A": 0.0,
+        "unresolved_passengers_B": 0.0,
+        "unresolved_passengers_total": 0.0,
+        "waiting_minutes_per_passenger_A": 0.0,
+        "waiting_minutes_per_passenger_B": 13.58490566,
+        "waiting_person_hours_A": 0.0,
+        "waiting_person_hours_B": 24.0,
+        "waiting_person_hours_total": 24.0
+      },
+      "trace": [
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 15.830726,
+          "bus_charge_kw": 0.0,
+          "buses_soc_kwh": {
+            "A0": 0.0,
+            "A1": 0.0,
+            "A2": 0.0,
+            "B0": 0.0,
+            "B1": 0.0,
+            "B2": 0.0
+          },
+          "chargers_used": 0,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 15.830726,
+          "headroom_message_kw": null,
+          "hour": 0,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 15.892889,
+          "bus_charge_kw": 0.0,
+          "buses_soc_kwh": {
+            "A0": 0.0,
+            "A1": 0.0,
+            "A2": 0.0,
+            "B0": 0.0,
+            "B1": 0.0,
+            "B2": 0.0
+          },
+          "chargers_used": 0,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 15.892889,
+          "headroom_message_kw": null,
+          "hour": 1,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 21.375906,
+          "bus_charge_kw": 0.0,
+          "buses_soc_kwh": {
+            "A0": 0.0,
+            "A1": 0.0,
+            "A2": 0.0,
+            "B0": 0.0,
+            "B1": 0.0,
+            "B2": 0.0
+          },
+          "chargers_used": 0,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 21.375906,
+          "headroom_message_kw": null,
+          "hour": 2,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 23.408139,
+          "bus_charge_kw": 0.0,
+          "buses_soc_kwh": {
+            "A0": 0.0,
+            "A1": 0.0,
+            "A2": 0.0,
+            "B0": 0.0,
+            "B1": 0.0,
+            "B2": 0.0
+          },
+          "chargers_used": 0,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 23.408139,
+          "headroom_message_kw": null,
+          "hour": 3,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 47.902208,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 42.75,
+            "A1": 42.75,
+            "A2": 0.0,
+            "B0": 42.75,
+            "B1": 0.0,
+            "B2": 0.0
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 182.902208,
+          "headroom_message_kw": 104.169274,
+          "hour": 4,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 0.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 90.669616,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 85.5,
+            "A1": 42.75,
+            "A2": 0.0,
+            "B0": 85.5,
+            "B1": 42.75,
+            "B2": 0.0
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 225.669616,
+          "headroom_message_kw": 104.107111,
+          "hour": 5,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 0.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 113.773571,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 29.8367,
+            "A1": 85.5,
+            "A2": 42.75,
+            "B0": 19.7161,
+            "B1": 85.5,
+            "B2": 0.0
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 242.205527,
+          "headroom_message_kw": 98.624094,
+          "hour": 6,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 6.568044,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 0.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 175.247995,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 29.8367,
+            "A1": 29.3252,
+            "A2": 85.5,
+            "B0": 62.4661,
+            "B1": 19.1116,
+            "B2": 42.75
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 288.403915,
+          "headroom_message_kw": 96.591861,
+          "hour": 7,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 21.84408,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 0.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 192.44694,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 72.5867,
+            "A1": 29.3252,
+            "A2": 28.784,
+            "B0": 105.2161,
+            "B1": 61.8616,
+            "B2": 42.75
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 286.15302,
+          "headroom_message_kw": 72.097792,
+          "hour": 8,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 1
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 41.29392,
+          "queues": {
+            "A": 0,
+            "B": 9
+          },
+          "transit_message_bus_kw": 135.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 9
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 211.170252,
+          "bus_charge_kw": 90.0,
+          "buses_soc_kwh": {
+            "A0": 15.445,
+            "A1": 72.0752,
+            "A2": 28.784,
+            "B0": 37.685,
+            "B1": 104.6116,
+            "B2": 42.75
+          },
+          "chargers_used": 2,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 243.080052,
+          "headroom_message_kw": 29.330384,
+          "hour": 9,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 1
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 58.0902,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 135.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 9
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 236.115386,
+          "bus_charge_kw": 90.0,
+          "buses_soc_kwh": {
+            "A0": 15.445,
+            "A1": 14.6959,
+            "A2": 71.534,
+            "B0": 37.685,
+            "B1": 36.7997,
+            "B2": 85.5
+          },
+          "chargers_used": 2,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 255.128906,
+          "headroom_message_kw": 12.794473,
+          "hour": 10,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 1
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 70.98648,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 135.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 9
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 233.392392,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 58.195,
+            "A1": 57.4459,
+            "A2": 13.9897,
+            "B0": 80.435,
+            "B1": 36.7997,
+            "B2": 17.4931
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 290.391072,
+          "headroom_message_kw": -33.403915,
+          "hour": 11,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 1
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 78.00132,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 135.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 9
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 246.204775,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 0.4857,
+            "A1": 100.1959,
+            "A2": 56.7397,
+            "B0": 12.2331,
+            "B1": 79.5497,
+            "B2": 17.4931
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 300.847015,
+          "headroom_message_kw": -31.15302,
+          "hour": 12,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 1
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 80.35776,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 135.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 9
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 235.501464,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 43.2357,
+            "A1": 42.4041,
+            "A2": 99.4897,
+            "B0": 12.2331,
+            "B1": 11.2503,
+            "B2": 60.2431
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 295.099224,
+          "headroom_message_kw": -33.080052,
+          "hour": 13,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 1
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 75.40224,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 90.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 9
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 231.771061,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 85.9857,
+            "A1": 42.4041,
+            "A2": 41.6022,
+            "B0": 54.9831,
+            "B1": 54.0003,
+            "B2": 60.2431
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 300.032701,
+          "headroom_message_kw": -45.128906,
+          "hour": 14,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 2
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 66.73836,
+          "queues": {
+            "A": 0,
+            "B": 5
+          },
+          "transit_message_bus_kw": 90.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 14
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 227.829501,
+          "bus_charge_kw": 90.0,
+          "buses_soc_kwh": {
+            "A0": 28.316,
+            "A1": 85.1541,
+            "A2": 41.6022,
+            "B0": 54.9831,
+            "B1": 96.7503,
+            "B2": 60.2431
+          },
+          "chargers_used": 2,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 299.368581,
+          "headroom_message_kw": -35.391072,
+          "hour": 15,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 3
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 18.46092,
+          "queues": {
+            "A": 0,
+            "B": 10
+          },
+          "transit_message_bus_kw": 135.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 24
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 174.212751,
+          "bus_charge_kw": 90.0,
+          "buses_soc_kwh": {
+            "A0": 28.316,
+            "A1": 28.4084,
+            "A2": 84.3522,
+            "B0": 54.9831,
+            "B1": 29.6872,
+            "B2": 102.9931
+          },
+          "chargers_used": 2,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 248.167551,
+          "headroom_message_kw": -45.847015,
+          "hour": 16,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 3
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 16.0452,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 135.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 24
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 125.060833,
+          "bus_charge_kw": 90.0,
+          "buses_soc_kwh": {
+            "A0": 71.066,
+            "A1": 28.4084,
+            "A2": 28.2731,
+            "B0": 97.7331,
+            "B1": 29.6872,
+            "B2": 36.7178
+          },
+          "chargers_used": 2,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 204.508309,
+          "headroom_message_kw": -40.099224,
+          "hour": 17,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 3
+          },
+          "price_eur_per_kwh": 0.3,
+          "pv_kwh": 10.552524,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 135.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 24
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 109.717205,
+          "bus_charge_kw": 90.0,
+          "buses_soc_kwh": {
+            "A0": 15.2113,
+            "A1": 71.1584,
+            "A2": 28.2731,
+            "B0": 31.723,
+            "B1": 72.4372,
+            "B2": 36.7178
+          },
+          "chargers_used": 2,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 198.334169,
+          "headroom_message_kw": -45.032701,
+          "hour": 18,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 3
+          },
+          "price_eur_per_kwh": 0.3,
+          "pv_kwh": 1.383036,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 135.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 24
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 108.722788,
+          "bus_charge_kw": 90.0,
+          "buses_soc_kwh": {
+            "A0": 15.2113,
+            "A1": 15.4918,
+            "A2": 71.0231,
+            "B0": 31.723,
+            "B1": 6.6494,
+            "B2": 79.4678
+          },
+          "chargers_used": 2,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 198.722788,
+          "headroom_message_kw": -89.368581,
+          "hour": 19,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 3
+          },
+          "price_eur_per_kwh": 0.3,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 90.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 24
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 104.342506,
+          "bus_charge_kw": 90.0,
+          "buses_soc_kwh": {
+            "A0": 57.9613,
+            "A1": 15.4918,
+            "A2": 15.2641,
+            "B0": 74.473,
+            "B1": 6.6494,
+            "B2": 13.5708
+          },
+          "chargers_used": 2,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 194.342506,
+          "headroom_message_kw": -38.167551,
+          "hour": 20,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 3
+          },
+          "price_eur_per_kwh": 0.3,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 90.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 24
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 38.123938,
+          "bus_charge_kw": 0.0,
+          "buses_soc_kwh": {
+            "A0": 2.4729,
+            "A1": 15.4918,
+            "A2": 15.2641,
+            "B0": 8.8958,
+            "B1": 6.6494,
+            "B2": 13.5708
+          },
+          "chargers_used": 0,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 38.123938,
+          "headroom_message_kw": 5.491691,
+          "hour": 21,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 3
+          },
+          "price_eur_per_kwh": 0.3,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 90.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 24
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 30.271074,
+          "bus_charge_kw": 0.0,
+          "buses_soc_kwh": {
+            "A0": 2.4729,
+            "A1": 15.4918,
+            "A2": 15.2641,
+            "B0": 8.8958,
+            "B1": 6.6494,
+            "B2": 13.5708
+          },
+          "chargers_used": 0,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 30.271074,
+          "headroom_message_kw": 11.665831,
+          "hour": 22,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 3
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 90.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 24
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 15.350773,
+          "bus_charge_kw": 0.0,
+          "buses_soc_kwh": {
+            "A0": 2.4729,
+            "A1": 15.4918,
+            "A2": 15.2641,
+            "B0": 8.8958,
+            "B1": 6.6494,
+            "B2": 13.5708
+          },
+          "chargers_used": 0,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 15.350773,
+          "headroom_message_kw": 11.277212,
+          "hour": 23,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 3
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 90.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 24
+          }
+        }
+      ]
+    },
+    "routed-energy-to-transit-only": {
+      "family": "routed",
+      "link_configuration": {
+        "delay_hours": 0,
+        "e_to_t": true,
+        "t_to_e": false
+      },
+      "messages": [
+        {
+          "issued_hour": 0,
+          "link": "energy->transit",
+          "payload_headroom_kw": 104.169274,
+          "received_hour": 0
+        },
+        {
+          "issued_hour": 1,
+          "link": "energy->transit",
+          "payload_headroom_kw": 104.107111,
+          "received_hour": 1
+        },
+        {
+          "issued_hour": 2,
+          "link": "energy->transit",
+          "payload_headroom_kw": 98.624094,
+          "received_hour": 2
+        },
+        {
+          "issued_hour": 3,
+          "link": "energy->transit",
+          "payload_headroom_kw": 96.591861,
+          "received_hour": 3
+        },
+        {
+          "issued_hour": 4,
+          "link": "energy->transit",
+          "payload_headroom_kw": 72.097792,
+          "received_hour": 4
+        },
+        {
+          "issued_hour": 5,
+          "link": "energy->transit",
+          "payload_headroom_kw": 29.330384,
+          "received_hour": 5
+        },
+        {
+          "issued_hour": 6,
+          "link": "energy->transit",
+          "payload_headroom_kw": 12.794473,
+          "received_hour": 6
+        },
+        {
+          "issued_hour": 7,
+          "link": "energy->transit",
+          "payload_headroom_kw": -33.403915,
+          "received_hour": 7
+        },
+        {
+          "issued_hour": 8,
+          "link": "energy->transit",
+          "payload_headroom_kw": -31.15302,
+          "received_hour": 8
+        },
+        {
+          "issued_hour": 9,
+          "link": "energy->transit",
+          "payload_headroom_kw": -33.080052,
+          "received_hour": 9
+        },
+        {
+          "issued_hour": 10,
+          "link": "energy->transit",
+          "payload_headroom_kw": -45.128906,
+          "received_hour": 10
+        },
+        {
+          "issued_hour": 11,
+          "link": "energy->transit",
+          "payload_headroom_kw": -35.391072,
+          "received_hour": 11
+        },
+        {
+          "issued_hour": 12,
+          "link": "energy->transit",
+          "payload_headroom_kw": -45.847015,
+          "received_hour": 12
+        },
+        {
+          "issued_hour": 13,
+          "link": "energy->transit",
+          "payload_headroom_kw": -40.099224,
+          "received_hour": 13
+        },
+        {
+          "issued_hour": 14,
+          "link": "energy->transit",
+          "payload_headroom_kw": -45.032701,
+          "received_hour": 14
+        },
+        {
+          "issued_hour": 15,
+          "link": "energy->transit",
+          "payload_headroom_kw": -89.368581,
+          "received_hour": 15
+        },
+        {
+          "issued_hour": 16,
+          "link": "energy->transit",
+          "payload_headroom_kw": -38.167551,
+          "received_hour": 16
+        },
+        {
+          "issued_hour": 17,
+          "link": "energy->transit",
+          "payload_headroom_kw": 5.491691,
+          "received_hour": 17
+        },
+        {
+          "issued_hour": 18,
+          "link": "energy->transit",
+          "payload_headroom_kw": 11.665831,
+          "received_hour": 18
+        },
+        {
+          "issued_hour": 19,
+          "link": "energy->transit",
+          "payload_headroom_kw": 11.277212,
+          "received_hour": 19
+        },
+        {
+          "issued_hour": 20,
+          "link": "energy->transit",
+          "payload_headroom_kw": 15.657494,
+          "received_hour": 20
+        },
+        {
+          "issued_hour": 21,
+          "link": "energy->transit",
+          "payload_headroom_kw": 81.876062,
+          "received_hour": 21
+        },
+        {
+          "issued_hour": 22,
+          "link": "energy->transit",
+          "payload_headroom_kw": 89.728926,
+          "received_hour": 22
+        },
+        {
+          "issued_hour": 23,
+          "link": "energy->transit",
+          "payload_headroom_kw": 104.649227,
+          "received_hour": 23
+        }
+      ],
+      "metrics": {
+        "battery_spill_kwh": 0.0,
+        "demand_passengers_A": 140.0,
+        "demand_passengers_B": 106.0,
+        "demand_passengers_total": 246.0,
+        "energy_balance_max_error": 0.0,
+        "energy_cost_eur": 859.338007092,
+        "grid_import_kwh": 4625.979023421,
+        "max_chargers_used": 3.0,
+        "messages_delivered": 24.0,
+        "missed_trips_A": 0.0,
+        "missed_trips_B": 1.0,
+        "missed_trips_total": 1.0,
+        "peak_kw": 344.368580867,
+        "served_passengers_A": 140.0,
+        "served_passengers_B": 106.0,
+        "served_passengers_total": 246.0,
+        "unresolved_passengers_A": 0.0,
+        "unresolved_passengers_B": 0.0,
+        "unresolved_passengers_total": 0.0,
+        "waiting_minutes_per_passenger_A": 0.0,
+        "waiting_minutes_per_passenger_B": 4.528301887,
+        "waiting_person_hours_A": 0.0,
+        "waiting_person_hours_B": 8.0,
+        "waiting_person_hours_total": 8.0
+      },
+      "trace": [
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 15.830726,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 42.75,
+            "A1": 42.75,
+            "A2": 0.0,
+            "B0": 42.75,
+            "B1": 0.0,
+            "B2": 0.0
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 150.830726,
+          "headroom_message_kw": 104.169274,
+          "hour": 0,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 15.892889,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 85.5,
+            "A1": 85.5,
+            "A2": 0.0,
+            "B0": 85.5,
+            "B1": 0.0,
+            "B2": 0.0
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 150.892889,
+          "headroom_message_kw": 104.107111,
+          "hour": 1,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 21.375906,
+          "bus_charge_kw": 77.368421,
+          "buses_soc_kwh": {
+            "A0": 110.0,
+            "A1": 110.0,
+            "A2": 0.0,
+            "B0": 110.0,
+            "B1": 0.0,
+            "B2": 0.0
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 98.744327,
+          "headroom_message_kw": 98.624094,
+          "hour": 2,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 23.408139,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 110.0,
+            "A1": 110.0,
+            "A2": 42.75,
+            "B0": 110.0,
+            "B1": 42.75,
+            "B2": 42.75
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 158.408139,
+          "headroom_message_kw": 96.591861,
+          "hour": 3,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 47.902208,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 110.0,
+            "A1": 110.0,
+            "A2": 85.5,
+            "B0": 110.0,
+            "B1": 85.5,
+            "B2": 85.5
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 182.902208,
+          "headroom_message_kw": 72.097792,
+          "hour": 4,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 90.669616,
+          "bus_charge_kw": 0.0,
+          "buses_soc_kwh": {
+            "A0": 110.0,
+            "A1": 110.0,
+            "A2": 85.5,
+            "B0": 110.0,
+            "B1": 85.5,
+            "B2": 85.5
+          },
+          "chargers_used": 0,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 90.669616,
+          "headroom_message_kw": 29.330384,
+          "hour": 5,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 113.773571,
+          "bus_charge_kw": 0.0,
+          "buses_soc_kwh": {
+            "A0": 54.3367,
+            "A1": 110.0,
+            "A2": 85.5,
+            "B0": 44.2161,
+            "B1": 85.5,
+            "B2": 85.5
+          },
+          "chargers_used": 0,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 107.205527,
+          "headroom_message_kw": 12.794473,
+          "hour": 6,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 6.568044,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 175.247995,
+          "bus_charge_kw": 0.0,
+          "buses_soc_kwh": {
+            "A0": 54.3367,
+            "A1": 53.8252,
+            "A2": 85.5,
+            "B0": 44.2161,
+            "B1": 19.1116,
+            "B2": 85.5
+          },
+          "chargers_used": 0,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 153.403915,
+          "headroom_message_kw": -33.403915,
+          "hour": 7,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 21.84408,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 192.44694,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 97.0867,
+            "A1": 53.8252,
+            "A2": 28.784,
+            "B0": 86.9661,
+            "B1": 61.8616,
+            "B2": 18.472
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 286.15302,
+          "headroom_message_kw": -31.15302,
+          "hour": 8,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 41.29392,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 211.170252,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 39.945,
+            "A1": 96.5752,
+            "A2": 28.784,
+            "B0": 19.435,
+            "B1": 104.6116,
+            "B2": 61.222
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 288.080052,
+          "headroom_message_kw": -33.080052,
+          "hour": 9,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 58.0902,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 236.115386,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 39.945,
+            "A1": 39.1959,
+            "A2": 71.534,
+            "B0": 62.185,
+            "B1": 36.7997,
+            "B2": 103.972
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 300.128906,
+          "headroom_message_kw": -45.128906,
+          "hour": 10,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 70.98648,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 233.392392,
+          "bus_charge_kw": 90.0,
+          "buses_soc_kwh": {
+            "A0": 82.695,
+            "A1": 39.1959,
+            "A2": 13.9897,
+            "B0": 104.935,
+            "B1": 36.7997,
+            "B2": 35.9651
+          },
+          "chargers_used": 2,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 245.391072,
+          "headroom_message_kw": -35.391072,
+          "hour": 11,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 78.00132,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 246.204775,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 24.9857,
+            "A1": 81.9459,
+            "A2": 56.7397,
+            "B0": 36.7331,
+            "B1": 79.5497,
+            "B2": 35.9651
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 300.847015,
+          "headroom_message_kw": -45.847015,
+          "hour": 12,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 80.35776,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 235.501464,
+          "bus_charge_kw": 90.0,
+          "buses_soc_kwh": {
+            "A0": 24.9857,
+            "A1": 24.1541,
+            "A2": 99.4897,
+            "B0": 36.7331,
+            "B1": 11.2503,
+            "B2": 78.7151
+          },
+          "chargers_used": 2,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 250.099224,
+          "headroom_message_kw": -40.099224,
+          "hour": 13,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 75.40224,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 231.771061,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 67.7357,
+            "A1": 24.1541,
+            "A2": 41.6022,
+            "B0": 79.4831,
+            "B1": 54.0003,
+            "B2": 10.3026
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 300.032701,
+          "headroom_message_kw": -45.032701,
+          "hour": 14,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 66.73836,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 227.829501,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 10.066,
+            "A1": 66.9041,
+            "A2": 41.6022,
+            "B0": 11.328,
+            "B1": 96.7503,
+            "B2": 53.0526
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 344.368581,
+          "headroom_message_kw": -89.368581,
+          "hour": 15,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 18.46092,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 174.212751,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 52.816,
+            "A1": 10.1584,
+            "A2": 84.3522,
+            "B0": 11.328,
+            "B1": 29.6872,
+            "B2": 95.8026
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 293.167551,
+          "headroom_message_kw": -38.167551,
+          "hour": 16,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 16.0452,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 125.060833,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 95.566,
+            "A1": 52.9084,
+            "A2": 28.2731,
+            "B0": 54.078,
+            "B1": 29.6872,
+            "B2": 29.5273
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 249.508309,
+          "headroom_message_kw": 5.491691,
+          "hour": 17,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.3,
+          "pv_kwh": 10.552524,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 109.717205,
+          "bus_charge_kw": 90.0,
+          "buses_soc_kwh": {
+            "A0": 39.7113,
+            "A1": 95.6584,
+            "A2": 28.2731,
+            "B0": 54.078,
+            "B1": 72.4372,
+            "B2": 29.5273
+          },
+          "chargers_used": 2,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 198.334169,
+          "headroom_message_kw": 11.665831,
+          "hour": 18,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 1
+          },
+          "price_eur_per_kwh": 0.3,
+          "pv_kwh": 1.383036,
+          "queues": {
+            "A": 0,
+            "B": 8
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 8
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 108.722788,
+          "bus_charge_kw": 90.0,
+          "buses_soc_kwh": {
+            "A0": 39.7113,
+            "A1": 39.9918,
+            "A2": 71.0231,
+            "B0": 54.078,
+            "B1": 6.6494,
+            "B2": 72.2773
+          },
+          "chargers_used": 2,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 198.722788,
+          "headroom_message_kw": 11.277212,
+          "hour": 19,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 1
+          },
+          "price_eur_per_kwh": 0.3,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 8
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 104.342506,
+          "bus_charge_kw": 90.0,
+          "buses_soc_kwh": {
+            "A0": 82.4613,
+            "A1": 39.9918,
+            "A2": 15.2641,
+            "B0": 96.828,
+            "B1": 6.6494,
+            "B2": 6.3803
+          },
+          "chargers_used": 2,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 194.342506,
+          "headroom_message_kw": 15.657494,
+          "hour": 20,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 1
+          },
+          "price_eur_per_kwh": 0.3,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 8
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 38.123938,
+          "bus_charge_kw": 0.0,
+          "buses_soc_kwh": {
+            "A0": 26.9729,
+            "A1": 39.9918,
+            "A2": 15.2641,
+            "B0": 31.2508,
+            "B1": 6.6494,
+            "B2": 6.3803
+          },
+          "chargers_used": 0,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 38.123938,
+          "headroom_message_kw": 81.876062,
+          "hour": 21,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 1
+          },
+          "price_eur_per_kwh": 0.3,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 8
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 30.271074,
+          "bus_charge_kw": 0.0,
+          "buses_soc_kwh": {
+            "A0": 26.9729,
+            "A1": 39.9918,
+            "A2": 15.2641,
+            "B0": 31.2508,
+            "B1": 6.6494,
+            "B2": 6.3803
+          },
+          "chargers_used": 0,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 30.271074,
+          "headroom_message_kw": 89.728926,
+          "hour": 22,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 1
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 8
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 15.350773,
+          "bus_charge_kw": 0.0,
+          "buses_soc_kwh": {
+            "A0": 26.9729,
+            "A1": 39.9918,
+            "A2": 15.2641,
+            "B0": 31.2508,
+            "B1": 6.6494,
+            "B2": 6.3803
+          },
+          "chargers_used": 0,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 15.350773,
+          "headroom_message_kw": 104.649227,
+          "hour": 23,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 1
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 8
+          }
+        }
+      ]
+    },
+    "routed-transit-to-energy-only": {
+      "family": "routed",
+      "link_configuration": {
+        "delay_hours": 0,
+        "e_to_t": false,
+        "t_to_e": true
+      },
+      "messages": [
+        {
+          "issued_hour": 0,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 0.0,
+          "received_hour": 0
+        },
+        {
+          "issued_hour": 1,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 0.0,
+          "received_hour": 1
+        },
+        {
+          "issued_hour": 2,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 0.0,
+          "received_hour": 2
+        },
+        {
+          "issued_hour": 3,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 0.0,
+          "received_hour": 3
+        },
+        {
+          "issued_hour": 4,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 90.0,
+          "received_hour": 4
+        },
+        {
+          "issued_hour": 5,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 135.0,
+          "received_hour": 5
+        },
+        {
+          "issued_hour": 6,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 135.0,
+          "received_hour": 6
+        },
+        {
+          "issued_hour": 7,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 135.0,
+          "received_hour": 7
+        },
+        {
+          "issued_hour": 8,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 90.0,
+          "received_hour": 8
+        },
+        {
+          "issued_hour": 9,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 90.0,
+          "received_hour": 9
+        },
+        {
+          "issued_hour": 10,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 90.0,
+          "received_hour": 10
+        },
+        {
+          "issued_hour": 11,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 135.0,
+          "received_hour": 11
+        },
+        {
+          "issued_hour": 12,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 135.0,
+          "received_hour": 12
+        },
+        {
+          "issued_hour": 13,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 135.0,
+          "received_hour": 13
+        },
+        {
+          "issued_hour": 14,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 90.0,
+          "received_hour": 14
+        },
+        {
+          "issued_hour": 15,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 90.0,
+          "received_hour": 15
+        },
+        {
+          "issued_hour": 16,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 90.0,
+          "received_hour": 16
+        },
+        {
+          "issued_hour": 17,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 90.0,
+          "received_hour": 17
+        },
+        {
+          "issued_hour": 18,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 90.0,
+          "received_hour": 18
+        },
+        {
+          "issued_hour": 19,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 90.0,
+          "received_hour": 19
+        },
+        {
+          "issued_hour": 20,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 90.0,
+          "received_hour": 20
+        },
+        {
+          "issued_hour": 21,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 0.0,
+          "received_hour": 21
+        },
+        {
+          "issued_hour": 22,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 0.0,
+          "received_hour": 22
+        },
+        {
+          "issued_hour": 23,
+          "link": "transit->energy",
+          "payload_bus_charge_kw": 0.0,
+          "received_hour": 23
+        }
+      ],
+      "metrics": {
+        "battery_spill_kwh": 0.0,
+        "demand_passengers_A": 140.0,
+        "demand_passengers_B": 106.0,
+        "demand_passengers_total": 246.0,
+        "energy_balance_max_error": 0.0,
+        "energy_cost_eur": 812.001164986,
+        "grid_import_kwh": 4278.610602369,
+        "max_chargers_used": 3.0,
+        "messages_delivered": 24.0,
+        "missed_trips_A": 0.0,
+        "missed_trips_B": 5.0,
+        "missed_trips_total": 5.0,
+        "peak_kw": 300.847014968,
+        "served_passengers_A": 140.0,
+        "served_passengers_B": 106.0,
+        "served_passengers_total": 246.0,
+        "unresolved_passengers_A": 0.0,
+        "unresolved_passengers_B": 0.0,
+        "unresolved_passengers_total": 0.0,
+        "waiting_minutes_per_passenger_A": 0.0,
+        "waiting_minutes_per_passenger_B": 37.924528302,
+        "waiting_person_hours_A": 0.0,
+        "waiting_person_hours_B": 67.0,
+        "waiting_person_hours_total": 67.0
+      },
+      "trace": [
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 15.830726,
+          "bus_charge_kw": 0.0,
+          "buses_soc_kwh": {
+            "A0": 0.0,
+            "A1": 0.0,
+            "A2": 0.0,
+            "B0": 0.0,
+            "B1": 0.0,
+            "B2": 0.0
+          },
+          "chargers_used": 0,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 15.830726,
+          "headroom_message_kw": null,
+          "hour": 0,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 0.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 15.892889,
+          "bus_charge_kw": 0.0,
+          "buses_soc_kwh": {
+            "A0": 0.0,
+            "A1": 0.0,
+            "A2": 0.0,
+            "B0": 0.0,
+            "B1": 0.0,
+            "B2": 0.0
+          },
+          "chargers_used": 0,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 15.892889,
+          "headroom_message_kw": null,
+          "hour": 1,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 0.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 21.375906,
+          "bus_charge_kw": 0.0,
+          "buses_soc_kwh": {
+            "A0": 0.0,
+            "A1": 0.0,
+            "A2": 0.0,
+            "B0": 0.0,
+            "B1": 0.0,
+            "B2": 0.0
+          },
+          "chargers_used": 0,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 21.375906,
+          "headroom_message_kw": null,
+          "hour": 2,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 0.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 23.408139,
+          "bus_charge_kw": 0.0,
+          "buses_soc_kwh": {
+            "A0": 0.0,
+            "A1": 0.0,
+            "A2": 0.0,
+            "B0": 0.0,
+            "B1": 0.0,
+            "B2": 0.0
+          },
+          "chargers_used": 0,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 23.408139,
+          "headroom_message_kw": null,
+          "hour": 3,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 0.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 47.902208,
+          "bus_charge_kw": 90.0,
+          "buses_soc_kwh": {
+            "A0": 42.75,
+            "A1": 0.0,
+            "A2": 0.0,
+            "B0": 42.75,
+            "B1": 0.0,
+            "B2": 0.0
+          },
+          "chargers_used": 2,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 137.902208,
+          "headroom_message_kw": null,
+          "hour": 4,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 90.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 90.669616,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 85.5,
+            "A1": 42.75,
+            "A2": 0.0,
+            "B0": 85.5,
+            "B1": 0.0,
+            "B2": 0.0
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 225.669616,
+          "headroom_message_kw": null,
+          "hour": 5,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 135.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 113.773571,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 29.8367,
+            "A1": 85.5,
+            "A2": 42.75,
+            "B0": 19.7161,
+            "B1": 42.75,
+            "B2": 0.0
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 242.205527,
+          "headroom_message_kw": null,
+          "hour": 6,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 6.568044,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 135.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 175.247995,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 29.8367,
+            "A1": 29.3252,
+            "A2": 85.5,
+            "B0": 62.4661,
+            "B1": 42.75,
+            "B2": 42.75
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 288.403915,
+          "headroom_message_kw": null,
+          "hour": 7,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 1
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 21.84408,
+          "queues": {
+            "A": 0,
+            "B": 9
+          },
+          "transit_message_bus_kw": 135.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 9
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 192.44694,
+          "bus_charge_kw": 90.0,
+          "buses_soc_kwh": {
+            "A0": 72.5867,
+            "A1": 29.3252,
+            "A2": 28.784,
+            "B0": 105.2161,
+            "B1": 42.75,
+            "B2": 42.75
+          },
+          "chargers_used": 2,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 241.15302,
+          "headroom_message_kw": null,
+          "hour": 8,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 2
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 41.29392,
+          "queues": {
+            "A": 0,
+            "B": 18
+          },
+          "transit_message_bus_kw": 90.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 27
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 211.170252,
+          "bus_charge_kw": 90.0,
+          "buses_soc_kwh": {
+            "A0": 15.445,
+            "A1": 72.0752,
+            "A2": 28.784,
+            "B0": 37.685,
+            "B1": 85.5,
+            "B2": 42.75
+          },
+          "chargers_used": 2,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 243.080052,
+          "headroom_message_kw": null,
+          "hour": 9,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 2
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 58.0902,
+          "queues": {
+            "A": 0,
+            "B": 7
+          },
+          "transit_message_bus_kw": 90.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 34
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 236.115386,
+          "bus_charge_kw": 90.0,
+          "buses_soc_kwh": {
+            "A0": 15.445,
+            "A1": 14.6959,
+            "A2": 71.534,
+            "B0": 37.685,
+            "B1": 17.6881,
+            "B2": 85.5
+          },
+          "chargers_used": 2,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 255.128906,
+          "headroom_message_kw": null,
+          "hour": 10,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 2
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 70.98648,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 90.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 34
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 233.392392,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 58.195,
+            "A1": 57.4459,
+            "A2": 13.9897,
+            "B0": 80.435,
+            "B1": 17.6881,
+            "B2": 17.4931
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 290.391072,
+          "headroom_message_kw": null,
+          "hour": 11,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 2
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 78.00132,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 135.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 34
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 246.204775,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 0.4857,
+            "A1": 100.1959,
+            "A2": 56.7397,
+            "B0": 12.2331,
+            "B1": 60.4381,
+            "B2": 17.4931
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 300.847015,
+          "headroom_message_kw": null,
+          "hour": 12,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 2
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 80.35776,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 135.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 34
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 235.501464,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 43.2357,
+            "A1": 42.4041,
+            "A2": 99.4897,
+            "B0": 12.2331,
+            "B1": 60.4381,
+            "B2": 60.2431
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 295.099224,
+          "headroom_message_kw": null,
+          "hour": 13,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 3
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 75.40224,
+          "queues": {
+            "A": 0,
+            "B": 5
+          },
+          "transit_message_bus_kw": 135.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 39
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 231.771061,
+          "bus_charge_kw": 90.0,
+          "buses_soc_kwh": {
+            "A0": 85.9857,
+            "A1": 42.4041,
+            "A2": 41.6022,
+            "B0": 54.9831,
+            "B1": 60.4381,
+            "B2": 60.2431
+          },
+          "chargers_used": 2,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 255.032701,
+          "headroom_message_kw": null,
+          "hour": 14,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 4
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 66.73836,
+          "queues": {
+            "A": 0,
+            "B": 10
+          },
+          "transit_message_bus_kw": 90.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 49
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 227.829501,
+          "bus_charge_kw": 90.0,
+          "buses_soc_kwh": {
+            "A0": 28.316,
+            "A1": 85.1541,
+            "A2": 41.6022,
+            "B0": 54.9831,
+            "B1": 103.1881,
+            "B2": 60.2431
+          },
+          "chargers_used": 2,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 299.368581,
+          "headroom_message_kw": null,
+          "hour": 15,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 5
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 18.46092,
+          "queues": {
+            "A": 0,
+            "B": 15
+          },
+          "transit_message_bus_kw": 90.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 64
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 174.212751,
+          "bus_charge_kw": 90.0,
+          "buses_soc_kwh": {
+            "A0": 28.316,
+            "A1": 28.4084,
+            "A2": 84.3522,
+            "B0": 54.9831,
+            "B1": 36.125,
+            "B2": 102.9931
+          },
+          "chargers_used": 2,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 248.167551,
+          "headroom_message_kw": null,
+          "hour": 16,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 5
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 16.0452,
+          "queues": {
+            "A": 0,
+            "B": 3
+          },
+          "transit_message_bus_kw": 90.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 67
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 125.060833,
+          "bus_charge_kw": 90.0,
+          "buses_soc_kwh": {
+            "A0": 71.066,
+            "A1": 28.4084,
+            "A2": 28.2731,
+            "B0": 97.7331,
+            "B1": 36.125,
+            "B2": 36.7178
+          },
+          "chargers_used": 2,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 204.508309,
+          "headroom_message_kw": null,
+          "hour": 17,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 5
+          },
+          "price_eur_per_kwh": 0.3,
+          "pv_kwh": 10.552524,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 90.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 67
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 109.717205,
+          "bus_charge_kw": 90.0,
+          "buses_soc_kwh": {
+            "A0": 15.2113,
+            "A1": 71.1584,
+            "A2": 28.2731,
+            "B0": 31.723,
+            "B1": 78.875,
+            "B2": 36.7178
+          },
+          "chargers_used": 2,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 198.334169,
+          "headroom_message_kw": null,
+          "hour": 18,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 5
+          },
+          "price_eur_per_kwh": 0.3,
+          "pv_kwh": 1.383036,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 90.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 67
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 108.722788,
+          "bus_charge_kw": 90.0,
+          "buses_soc_kwh": {
+            "A0": 15.2113,
+            "A1": 15.4918,
+            "A2": 71.0231,
+            "B0": 31.723,
+            "B1": 13.0872,
+            "B2": 79.4678
+          },
+          "chargers_used": 2,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 198.722788,
+          "headroom_message_kw": null,
+          "hour": 19,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 5
+          },
+          "price_eur_per_kwh": 0.3,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 90.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 67
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 104.342506,
+          "bus_charge_kw": 90.0,
+          "buses_soc_kwh": {
+            "A0": 57.9613,
+            "A1": 15.4918,
+            "A2": 15.2641,
+            "B0": 74.473,
+            "B1": 13.0872,
+            "B2": 13.5708
+          },
+          "chargers_used": 2,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 194.342506,
+          "headroom_message_kw": null,
+          "hour": 20,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 5
+          },
+          "price_eur_per_kwh": 0.3,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 90.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 67
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 38.123938,
+          "bus_charge_kw": 0.0,
+          "buses_soc_kwh": {
+            "A0": 2.4729,
+            "A1": 15.4918,
+            "A2": 15.2641,
+            "B0": 8.8958,
+            "B1": 13.0872,
+            "B2": 13.5708
+          },
+          "chargers_used": 0,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 38.123938,
+          "headroom_message_kw": null,
+          "hour": 21,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 5
+          },
+          "price_eur_per_kwh": 0.3,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 0.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 67
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 30.271074,
+          "bus_charge_kw": 0.0,
+          "buses_soc_kwh": {
+            "A0": 2.4729,
+            "A1": 15.4918,
+            "A2": 15.2641,
+            "B0": 8.8958,
+            "B1": 13.0872,
+            "B2": 13.5708
+          },
+          "chargers_used": 0,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 30.271074,
+          "headroom_message_kw": null,
+          "hour": 22,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 5
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 0.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 67
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 15.350773,
+          "bus_charge_kw": 0.0,
+          "buses_soc_kwh": {
+            "A0": 2.4729,
+            "A1": 15.4918,
+            "A2": 15.2641,
+            "B0": 8.8958,
+            "B1": 13.0872,
+            "B2": 13.5708
+          },
+          "chargers_used": 0,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 15.350773,
+          "headroom_message_kw": null,
+          "hour": 23,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 5
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": 0.0,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 67
+          }
+        }
+      ]
+    },
+    "separate-no-links": {
+      "family": "separate",
+      "link_configuration": {
+        "delay_hours": 0,
+        "e_to_t": false,
+        "t_to_e": false
+      },
+      "messages": [],
+      "metrics": {
+        "battery_spill_kwh": 0.0,
+        "demand_passengers_A": 140.0,
+        "demand_passengers_B": 106.0,
+        "demand_passengers_total": 246.0,
+        "energy_balance_max_error": 0.0,
+        "energy_cost_eur": 812.001164986,
+        "grid_import_kwh": 4278.610602369,
+        "max_chargers_used": 3.0,
+        "messages_delivered": 0.0,
+        "missed_trips_A": 0.0,
+        "missed_trips_B": 5.0,
+        "missed_trips_total": 5.0,
+        "peak_kw": 300.847014968,
+        "served_passengers_A": 140.0,
+        "served_passengers_B": 106.0,
+        "served_passengers_total": 246.0,
+        "unresolved_passengers_A": 0.0,
+        "unresolved_passengers_B": 0.0,
+        "unresolved_passengers_total": 0.0,
+        "waiting_minutes_per_passenger_A": 0.0,
+        "waiting_minutes_per_passenger_B": 37.924528302,
+        "waiting_person_hours_A": 0.0,
+        "waiting_person_hours_B": 67.0,
+        "waiting_person_hours_total": 67.0
+      },
+      "trace": [
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 15.830726,
+          "bus_charge_kw": 0.0,
+          "buses_soc_kwh": {
+            "A0": 0.0,
+            "A1": 0.0,
+            "A2": 0.0,
+            "B0": 0.0,
+            "B1": 0.0,
+            "B2": 0.0
+          },
+          "chargers_used": 0,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 15.830726,
+          "headroom_message_kw": null,
+          "hour": 0,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 15.892889,
+          "bus_charge_kw": 0.0,
+          "buses_soc_kwh": {
+            "A0": 0.0,
+            "A1": 0.0,
+            "A2": 0.0,
+            "B0": 0.0,
+            "B1": 0.0,
+            "B2": 0.0
+          },
+          "chargers_used": 0,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 15.892889,
+          "headroom_message_kw": null,
+          "hour": 1,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 21.375906,
+          "bus_charge_kw": 0.0,
+          "buses_soc_kwh": {
+            "A0": 0.0,
+            "A1": 0.0,
+            "A2": 0.0,
+            "B0": 0.0,
+            "B1": 0.0,
+            "B2": 0.0
+          },
+          "chargers_used": 0,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 21.375906,
+          "headroom_message_kw": null,
+          "hour": 2,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 23.408139,
+          "bus_charge_kw": 0.0,
+          "buses_soc_kwh": {
+            "A0": 0.0,
+            "A1": 0.0,
+            "A2": 0.0,
+            "B0": 0.0,
+            "B1": 0.0,
+            "B2": 0.0
+          },
+          "chargers_used": 0,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 23.408139,
+          "headroom_message_kw": null,
+          "hour": 3,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 47.902208,
+          "bus_charge_kw": 90.0,
+          "buses_soc_kwh": {
+            "A0": 42.75,
+            "A1": 0.0,
+            "A2": 0.0,
+            "B0": 42.75,
+            "B1": 0.0,
+            "B2": 0.0
+          },
+          "chargers_used": 2,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 137.902208,
+          "headroom_message_kw": null,
+          "hour": 4,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 90.669616,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 85.5,
+            "A1": 42.75,
+            "A2": 0.0,
+            "B0": 85.5,
+            "B1": 0.0,
+            "B2": 0.0
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 225.669616,
+          "headroom_message_kw": null,
+          "hour": 5,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 113.773571,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 29.8367,
+            "A1": 85.5,
+            "A2": 42.75,
+            "B0": 19.7161,
+            "B1": 42.75,
+            "B2": 0.0
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 242.205527,
+          "headroom_message_kw": null,
+          "hour": 6,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 0
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 6.568044,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 0
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 175.247995,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 29.8367,
+            "A1": 29.3252,
+            "A2": 85.5,
+            "B0": 62.4661,
+            "B1": 42.75,
+            "B2": 42.75
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 288.403915,
+          "headroom_message_kw": null,
+          "hour": 7,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 1
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 21.84408,
+          "queues": {
+            "A": 0,
+            "B": 9
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 9
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 192.44694,
+          "bus_charge_kw": 90.0,
+          "buses_soc_kwh": {
+            "A0": 72.5867,
+            "A1": 29.3252,
+            "A2": 28.784,
+            "B0": 105.2161,
+            "B1": 42.75,
+            "B2": 42.75
+          },
+          "chargers_used": 2,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 241.15302,
+          "headroom_message_kw": null,
+          "hour": 8,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 2
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 41.29392,
+          "queues": {
+            "A": 0,
+            "B": 18
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 27
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 211.170252,
+          "bus_charge_kw": 90.0,
+          "buses_soc_kwh": {
+            "A0": 15.445,
+            "A1": 72.0752,
+            "A2": 28.784,
+            "B0": 37.685,
+            "B1": 85.5,
+            "B2": 42.75
+          },
+          "chargers_used": 2,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 243.080052,
+          "headroom_message_kw": null,
+          "hour": 9,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 2
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 58.0902,
+          "queues": {
+            "A": 0,
+            "B": 7
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 34
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 236.115386,
+          "bus_charge_kw": 90.0,
+          "buses_soc_kwh": {
+            "A0": 15.445,
+            "A1": 14.6959,
+            "A2": 71.534,
+            "B0": 37.685,
+            "B1": 17.6881,
+            "B2": 85.5
+          },
+          "chargers_used": 2,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 255.128906,
+          "headroom_message_kw": null,
+          "hour": 10,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 2
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 70.98648,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 34
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 233.392392,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 58.195,
+            "A1": 57.4459,
+            "A2": 13.9897,
+            "B0": 80.435,
+            "B1": 17.6881,
+            "B2": 17.4931
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 290.391072,
+          "headroom_message_kw": null,
+          "hour": 11,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 2
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 78.00132,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 34
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 246.204775,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 0.4857,
+            "A1": 100.1959,
+            "A2": 56.7397,
+            "B0": 12.2331,
+            "B1": 60.4381,
+            "B2": 17.4931
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 300.847015,
+          "headroom_message_kw": null,
+          "hour": 12,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 2
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 80.35776,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 34
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 235.501464,
+          "bus_charge_kw": 135.0,
+          "buses_soc_kwh": {
+            "A0": 43.2357,
+            "A1": 42.4041,
+            "A2": 99.4897,
+            "B0": 12.2331,
+            "B1": 60.4381,
+            "B2": 60.2431
+          },
+          "chargers_used": 3,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 295.099224,
+          "headroom_message_kw": null,
+          "hour": 13,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 3
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 75.40224,
+          "queues": {
+            "A": 0,
+            "B": 5
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 39
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 231.771061,
+          "bus_charge_kw": 90.0,
+          "buses_soc_kwh": {
+            "A0": 85.9857,
+            "A1": 42.4041,
+            "A2": 41.6022,
+            "B0": 54.9831,
+            "B1": 60.4381,
+            "B2": 60.2431
+          },
+          "chargers_used": 2,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 255.032701,
+          "headroom_message_kw": null,
+          "hour": 14,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 4
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 66.73836,
+          "queues": {
+            "A": 0,
+            "B": 10
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 49
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 227.829501,
+          "bus_charge_kw": 90.0,
+          "buses_soc_kwh": {
+            "A0": 28.316,
+            "A1": 85.1541,
+            "A2": 41.6022,
+            "B0": 54.9831,
+            "B1": 103.1881,
+            "B2": 60.2431
+          },
+          "chargers_used": 2,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 299.368581,
+          "headroom_message_kw": null,
+          "hour": 15,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 5
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 18.46092,
+          "queues": {
+            "A": 0,
+            "B": 15
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 64
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 174.212751,
+          "bus_charge_kw": 90.0,
+          "buses_soc_kwh": {
+            "A0": 28.316,
+            "A1": 28.4084,
+            "A2": 84.3522,
+            "B0": 54.9831,
+            "B1": 36.125,
+            "B2": 102.9931
+          },
+          "chargers_used": 2,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 248.167551,
+          "headroom_message_kw": null,
+          "hour": 16,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 5
+          },
+          "price_eur_per_kwh": 0.18,
+          "pv_kwh": 16.0452,
+          "queues": {
+            "A": 0,
+            "B": 3
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 67
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 125.060833,
+          "bus_charge_kw": 90.0,
+          "buses_soc_kwh": {
+            "A0": 71.066,
+            "A1": 28.4084,
+            "A2": 28.2731,
+            "B0": 97.7331,
+            "B1": 36.125,
+            "B2": 36.7178
+          },
+          "chargers_used": 2,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 204.508309,
+          "headroom_message_kw": null,
+          "hour": 17,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 5
+          },
+          "price_eur_per_kwh": 0.3,
+          "pv_kwh": 10.552524,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 67
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 109.717205,
+          "bus_charge_kw": 90.0,
+          "buses_soc_kwh": {
+            "A0": 15.2113,
+            "A1": 71.1584,
+            "A2": 28.2731,
+            "B0": 31.723,
+            "B1": 78.875,
+            "B2": 36.7178
+          },
+          "chargers_used": 2,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 198.334169,
+          "headroom_message_kw": null,
+          "hour": 18,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 5
+          },
+          "price_eur_per_kwh": 0.3,
+          "pv_kwh": 1.383036,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 67
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 108.722788,
+          "bus_charge_kw": 90.0,
+          "buses_soc_kwh": {
+            "A0": 15.2113,
+            "A1": 15.4918,
+            "A2": 71.0231,
+            "B0": 31.723,
+            "B1": 13.0872,
+            "B2": 79.4678
+          },
+          "chargers_used": 2,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 198.722788,
+          "headroom_message_kw": null,
+          "hour": 19,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 5
+          },
+          "price_eur_per_kwh": 0.3,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 67
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 104.342506,
+          "bus_charge_kw": 90.0,
+          "buses_soc_kwh": {
+            "A0": 57.9613,
+            "A1": 15.4918,
+            "A2": 15.2641,
+            "B0": 74.473,
+            "B1": 13.0872,
+            "B2": 13.5708
+          },
+          "chargers_used": 2,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 194.342506,
+          "headroom_message_kw": null,
+          "hour": 20,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 5
+          },
+          "price_eur_per_kwh": 0.3,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 67
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 38.123938,
+          "bus_charge_kw": 0.0,
+          "buses_soc_kwh": {
+            "A0": 2.4729,
+            "A1": 15.4918,
+            "A2": 15.2641,
+            "B0": 8.8958,
+            "B1": 13.0872,
+            "B2": 13.5708
+          },
+          "chargers_used": 0,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 38.123938,
+          "headroom_message_kw": null,
+          "hour": 21,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 5
+          },
+          "price_eur_per_kwh": 0.3,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 67
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 30.271074,
+          "bus_charge_kw": 0.0,
+          "buses_soc_kwh": {
+            "A0": 2.4729,
+            "A1": 15.4918,
+            "A2": 15.2641,
+            "B0": 8.8958,
+            "B1": 13.0872,
+            "B2": 13.5708
+          },
+          "chargers_used": 0,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 30.271074,
+          "headroom_message_kw": null,
+          "hour": 22,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 5
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 67
+          }
+        },
+        {
+          "battery_bus_kwh": 0.0,
+          "building_base_kwh": 15.350773,
+          "bus_charge_kw": 0.0,
+          "buses_soc_kwh": {
+            "A0": 2.4729,
+            "A1": 15.4918,
+            "A2": 15.2641,
+            "B0": 8.8958,
+            "B1": 13.0872,
+            "B2": 13.5708
+          },
+          "chargers_used": 0,
+          "energy_battery_soc_kwh": 0.0,
+          "grid_import_kw": 15.350773,
+          "headroom_message_kw": null,
+          "hour": 23,
+          "missed_trips_cumulative": {
+            "A": 0,
+            "B": 5
+          },
+          "price_eur_per_kwh": 0.1,
+          "pv_kwh": 0.0,
+          "queues": {
+            "A": 0,
+            "B": 0
+          },
+          "transit_message_bus_kw": null,
+          "waiting_person_hours_cumulative": {
+            "A": 0,
+            "B": 67
+          }
+        }
+      ]
+    }
+  }
+}

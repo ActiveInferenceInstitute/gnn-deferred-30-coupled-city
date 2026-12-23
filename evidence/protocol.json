@@ -1,0 +1,301 @@
+{
+  "date": "2026-12-22",
+  "energy12_adapter": {
+    "battery_eta_one_way": 0.9486832980505138,
+    "battery_round_trip_efficiency": 0.9,
+    "battery_rule": "discharge above 95 kW target down to target; charge only from PV surplus; never grid-charge",
+    "battery_target_kw": 95.0,
+    "community_building_base": "sum over two buildings of non_shiftable_load + dhw_demand/dhw_efficiency + cooling_demand/cooling_COP + heating_demand/heating_COP",
+    "community_pv": "sum of PV nominal_power * solar_generation_W_per_kW / 1000",
+    "feeder_limit_kw": 120.0,
+    "shared_battery_kwh": 220.0,
+    "shared_battery_power_kw": 115.0,
+    "source": "pinned CityLearn challenge_2021 weather/load/PV/schema files copied from Study 12",
+    "tariff_schedule_eur_per_kwh": [
+      0.1,
+      0.1,
+      0.1,
+      0.1,
+      0.1,
+      0.1,
+      0.1,
+      0.18,
+      0.18,
+      0.18,
+      0.18,
+      0.18,
+      0.18,
+      0.18,
+      0.18,
+      0.18,
+      0.18,
+      0.3,
+      0.3,
+      0.3,
+      0.3,
+      0.3,
+      0.1,
+      0.1
+    ]
+  },
+  "limitations": [
+    "One pinned CityLearn 2021 two-building energy scenario and synthetic two-route electric bus adaptation; not a physical district.",
+    "Study 09 upstream is a 3,600-second interchange fixture; daily fleet schedule and charger parameters are an explicit new adaptation layer, not a claim about the upstream fixture.",
+    "Fleet/day populations are deterministic weather-shock days; no independent empirical sample or statistical generalization.",
+    "Link delay is a fixed integer-hour age, not a network protocol simulation."
+  ],
+  "message_contract": {
+    "delay_rule": "received_hour = issued_hour + delay_hours; no message delivered before delay reaches 0",
+    "energy->transit": "headroom message payload = feeder_limit - building_net(source hour); issued hour = received hour - delay; used only when received and payload >= 40.0 kW to permit discretionary precharging",
+    "link_removal": "missing link behaves as no message; separate has both links removed; central uses current full state without message delay",
+    "transit->energy": "bus charging demand message payload = actual bus charger load at source hour; used as battery-rule estimate when received"
+  },
+  "policies": {
+    "centralized": "service-first joint scheduler fills all charger slots with mandatory then discretionary eligible buses; community battery uses actual current bus charging",
+    "routed": "threshold mandatory charging plus discretionary precharging when received energy->transit headroom >= threshold; energy battery uses delayed transit->energy message if present",
+    "separate": "independent transit just-in-time charging and building-only battery rule; no messages"
+  },
+  "release_boundary": "Local exploratory co-simulation only. No remote writes, publication, merge or deposit. No citywide or delivery claim.",
+  "schema": "coupled-city-pilot-protocol/v1",
+  "shared_clock": {
+    "clock": "integer local hour 0..23 within each day; day 0..364 within pinned CityLearn year blocks 1..3",
+    "days_per_year": 365,
+    "held_out_citylearn_years": [
+      1,
+      2,
+      3
+    ],
+    "hours_per_day": 24
+  },
+  "sources": {
+    "files": {
+      "data/citylearn_v3.8.4_challenge_2021/Building_1.csv": "ca20a1b109f47dbd0f583d5bff19dc0b7f1ba10558b4e6f7321be62b1e6a7a54",
+      "data/citylearn_v3.8.4_challenge_2021/Building_2.csv": "9a9a8ca45f393191c0c7598dc61b5141f5a90caa4a2a0c740fe53aef10120722",
+      "data/citylearn_v3.8.4_challenge_2021/LICENSE": "cf8ca9083bab22bae2f2fa07e64827c0fbb71f0ebb73a21420455c0b11ef4ed4",
+      "data/citylearn_v3.8.4_challenge_2021/schema.json": "aea895bc4e7236eebac25a382e98d609741339eabcab0b96d0893b988c402362",
+      "data/citylearn_v3.8.4_challenge_2021/weather.csv": "916902d635a21a40a2a252e8dcd7f4b377eb1c36fefdaaa88830f38b2d858811",
+      "data/transit09/LICENSE": "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a",
+      "data/transit09/domain.json": "3c9d2ccdfb33aeaa108c45469a1c6588edd9a182a8a5eebf1fce876b159904d7",
+      "data/transit09/primary.json": "ee8ff0f191bba862f526d1794c98e0819efe69d3b3dfad604a891d273a457af8",
+      "data/transit09/public-primary.json": "c71b6796a43610326a42101a87b5a19b43c024c9d5357431cb73e9893d6295ee",
+      "data/transit09/public-second.json": "e70a6800f7d49e74b8b9309fd78014bb31a169db31c482329c4bb83b39bb61ca",
+      "data/transit09/second.json": "d7a66abeb27a3eed3775f423a8121eb861f131d2b032b1110d6f6bc5ea60e46d",
+      "data/transit09/transfer-holds.gnn.md": "e6c6a8b3b8e53481fae5977632f501ed80b7ae4406b4d8bcb5ba3866f2e2e5c0"
+    },
+    "manifest": "data/source.json",
+    "manifest_sha256": "baf6ccd875822c3bb2f035519d66f54bf79e495d74bdc4de96c4fcb1343ae9dd",
+    "sources": {
+      "citylearn": {
+        "commit": "46af9a2979ce4b5216cd19f71d290eb07456c6ef",
+        "dataset": "citylearn_challenge_2021",
+        "license": "MIT",
+        "repository": "https://github.com/citylearn-project/CityLearn",
+        "tag": "v3.8.4"
+      },
+      "transit09": {
+        "commit": "6a69456680f5e0d57e19bf5adbe032735a0c87de",
+        "files": "domain.json, transfer-holds model, settings and public evidence receipts",
+        "license": "MIT",
+        "repository": "https://github.com/ActiveInferenceInstitute/gnn-domain-transit"
+      }
+    }
+  },
+  "study": "Deferred Study 30: The city as coupled infrastructure",
+  "transit09_adapter": {
+    "arrival_multiplier_24h": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      1.5,
+      1.5,
+      1.5,
+      1.5,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      0.8,
+      1.4,
+      1.4,
+      1.4,
+      1.4,
+      0.7,
+      0.7,
+      0.0,
+      0.0
+    ],
+    "arrivals_base_per_hour": {
+      "A": 8,
+      "B": 6
+    },
+    "base_trip_energy_kwh": {
+      "A": 55.0,
+      "B": 65.0
+    },
+    "bus_battery_kwh": 110.0,
+    "bus_schedule": {
+      "A0": [
+        6,
+        9,
+        12,
+        15,
+        18,
+        21
+      ],
+      "A1": [
+        7,
+        10,
+        13,
+        16,
+        19
+      ],
+      "A2": [
+        8,
+        11,
+        14,
+        17,
+        20
+      ],
+      "B0": [
+        6,
+        9,
+        12,
+        15,
+        18,
+        21
+      ],
+      "B1": [
+        7,
+        10,
+        13,
+        16,
+        19
+      ],
+      "B2": [
+        8,
+        11,
+        14,
+        17,
+        20
+      ]
+    },
+    "buses": [
+      "A0",
+      "A1",
+      "A2",
+      "B0",
+      "B1",
+      "B2"
+    ],
+    "buses_per_route": 3,
+    "charge_efficiency": 0.95,
+    "charger_count": 3,
+    "charger_power_kw": 45.0,
+    "daily_adaptation": "two routes and three buses per route are retained; departures are adapted to hourly service hours 06..21 on a daily electric-depot episode",
+    "routes": [
+      "A",
+      "B"
+    ],
+    "schedule_hours": [
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21
+    ],
+    "seat_capacity": 20,
+    "stored_per_charge_hour_kwh": 42.75,
+    "travel_shock_days": [
+      45,
+      140,
+      230,
+      320
+    ],
+    "travel_shock_factor": 1.2,
+    "upstream_commit": "6a69456680f5e0d57e19bf5adbe032735a0c87de",
+    "upstream_fixture": "two routes, three buses per route, twenty-seat capacity, 600-second scheduled spacing in Study 09 primary fixture",
+    "upstream_repository": "ActiveInferenceInstitute/gnn-domain-transit",
+    "weather_energy_factor": "1 + 0.012*max(0, 12-T_out) + 0.006*max(0, T_out-26), clipped [1.0, 1.35]"
+  },
+  "units": {
+    "cost": "EUR",
+    "electric_energy": "kWh",
+    "electric_power": "kW",
+    "seats": "passengers per scheduled trip",
+    "time": "one hour per step (kWh = average kW over one hour)",
+    "waiting": "passenger-hours then passenger-minutes per passenger"
+  },
+  "variants": [
+    {
+      "delay_hours": 0,
+      "e_to_t_link": false,
+      "family": "separate",
+      "label": "separate-no-links",
+      "role": "separate",
+      "t_to_e_link": false
+    },
+    {
+      "delay_hours": 0,
+      "e_to_t_link": true,
+      "family": "routed",
+      "label": "routed-both-delay0",
+      "role": "routed",
+      "t_to_e_link": true
+    },
+    {
+      "delay_hours": 2,
+      "e_to_t_link": true,
+      "family": "routed",
+      "label": "routed-both-delay2",
+      "role": "routed",
+      "t_to_e_link": true
+    },
+    {
+      "delay_hours": 4,
+      "e_to_t_link": true,
+      "family": "routed",
+      "label": "routed-both-delay4",
+      "role": "routed",
+      "t_to_e_link": true
+    },
+    {
+      "delay_hours": 0,
+      "e_to_t_link": true,
+      "family": "routed",
+      "label": "routed-energy-to-transit-only",
+      "role": "routed",
+      "t_to_e_link": false
+    },
+    {
+      "delay_hours": 0,
+      "e_to_t_link": false,
+      "family": "routed",
+      "label": "routed-transit-to-energy-only",
+      "role": "routed",
+      "t_to_e_link": true
+    },
+    {
+      "delay_hours": 0,
+      "e_to_t_link": true,
+      "family": "centralized",
+      "label": "centralized-full-info",
+      "role": "central",
+      "t_to_e_link": true
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+paper:
+  title: "The city as coupled infrastructure: when should the bus fleet and the grid plan together?"
+  cover:
+    image: docs/manuscript/figures/cover.png
+    alt: "Graphical abstract. Seven variants of an electric bus depot coupled to a CityLearn two-building community-energy feeder run over 1,095 held-out service days each (7,665 day runs) on a shared hourly clock with energy balances closing exactly. Versus separate control, centralized scheduling cuts missed trips from 3,523 to 42 and mean peak from 228.2 to 220.2 kW while raising mean energy cost from 611.7 to 638.3 EUR/day. All missed trips occur on route B, which falls from 23.846 to 0.275 waiting min/passenger under centralization. Synthetic two-system co-simulation; no citywide or deployment claim."
+  frontmatter:
+  - 00a_plate.md
+  - 00b_plate.md
+  - 00c_plate.md
+  - 00d_plate.md
+authors:
+- name: Daniel Ari Friedman
+  affiliation: Active Inference Institute
+  email: daniel@activeinference.institute
+  orcid: 0000-0001-6232-9096
+publication:
+  release_status: unreleased
+metadata:
+  language: en
+manuscript_dir: docs/manuscript
+rendering:
+  section_breaks: false
+  figure_height_fraction: 0.59
+  front_matter_figure_height_fraction: 0.64
+  cover_height_fraction: 0.51
+  include_date: false
+render:
+  formats:
+    pdf: true
+    html: true
+    slides: false
+    docx: false
+    epub: false

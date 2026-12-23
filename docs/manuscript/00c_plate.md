@@ -1,0 +1,3 @@
+# Delay and link-removal stress
+
+![Delay and link-removal stress on the shared message contract: routed variants with 0, 2 and 4 hour delay and one-way link removal; removing transit-to-energy leaves service identical to separate, while removing energy-to-transit preserves routed delay-0 service and shifts cost.](figures/delay.png){#fig:delay width=100% fig-alt="Delay and link-removal stress on the shared message contract: routed variants with 0, 2 and 4 hour delay and one-way link removal; removing transit-to-energy leaves service identical to separate, while removing energy-to-transit preserves routed delay-0 service and shifts cost."}

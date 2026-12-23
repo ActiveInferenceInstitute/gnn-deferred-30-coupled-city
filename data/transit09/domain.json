@@ -1,0 +1,13 @@
+{
+  "id": "09",
+  "repository": "gnn-domain-transit",
+  "historical": "gnn-transit",
+  "branch": "codex/09-transit",
+  "case": "09-transit",
+  "baseline": "3f252e619074b4e3611aa2c4f0f08c679e627589",
+  "studies": [
+    "primary",
+    "second"
+  ],
+  "capabilities": []
+}

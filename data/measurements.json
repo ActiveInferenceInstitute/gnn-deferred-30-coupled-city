@@ -1,0 +1,1183 @@
+{
+  "derived": {
+    "buses": 6,
+    "buses_per_route": 3,
+    "chargers": 3,
+    "day_runs": 7665,
+    "days_per_variant": 1095,
+    "days_per_year": 365,
+    "held_out_years": 3,
+    "hours_per_day": 24,
+    "tests": 15,
+    "variants": 7
+  },
+  "evidence": {
+    "analysis.json": {
+      "gate_checks": {
+        "all_day_metrics_finite": true,
+        "all_energy_balances_ok": true,
+        "charger_cap_respected": true,
+        "day_runs": 7665,
+        "expected_day_runs": 7665,
+        "held_out_years": [
+          1,
+          2,
+          3
+        ],
+        "max_chargers_used": 3,
+        "max_energy_balance_error": 0.0,
+        "pilot_gate_satisfied": true
+      },
+      "pairwise": {
+        "centralized-full-info_minus_routed-both-delay0": {
+          "energy_cost_eur": {
+            "by_year": {
+              "1": 9.944951602,
+              "2": 14.039454468,
+              "3": 9.628162697
+            },
+            "days_left_higher": 544,
+            "days_left_lower": 74,
+            "days_tied": 477,
+            "mean_difference_left_minus_right": 11.204189589
+          },
+          "missed_trips_total": {
+            "by_year": {
+              "1": -0.369863014,
+              "2": -0.550684932,
+              "3": -0.37260274
+            },
+            "days_left_higher": 0,
+            "days_left_lower": 327,
+            "days_tied": 768,
+            "mean_difference_left_minus_right": -0.431050228
+          },
+          "peak_kw": {
+            "by_year": {
+              "1": -1.947506174,
+              "2": -2.176378218,
+              "3": -1.934831094
+            },
+            "days_left_higher": 133,
+            "days_left_lower": 356,
+            "days_tied": 606,
+            "mean_difference_left_minus_right": -2.019571829
+          },
+          "unresolved_passengers_total": {
+            "by_year": {
+              "1": -0.131506849,
+              "2": -0.361643836,
+              "3": -0.219178082
+            },
+            "days_left_higher": 0,
+            "days_left_lower": 48,
+            "days_tied": 1047,
+            "mean_difference_left_minus_right": -0.237442922
+          },
+          "waiting_minutes_per_passenger_A": {
+            "by_year": {
+              "1": 0.0,
+              "2": 0.0,
+              "3": 0.0
+            },
+            "days_left_higher": 0,
+            "days_left_lower": 0,
+            "days_tied": 1095,
+            "mean_difference_left_minus_right": 0.0
+          },
+          "waiting_minutes_per_passenger_B": {
+            "by_year": {
+              "1": -2.39596795,
+              "2": -3.718790385,
+              "3": -2.436288447
+            },
+            "days_left_higher": 0,
+            "days_left_lower": 327,
+            "days_tied": 768,
+            "mean_difference_left_minus_right": -2.850348927
+          },
+          "waiting_person_hours_total": {
+            "by_year": {
+              "1": -4.232876712,
+              "2": -6.569863014,
+              "3": -4.304109589
+            },
+            "days_left_higher": 0,
+            "days_left_lower": 327,
+            "days_tied": 768,
+            "mean_difference_left_minus_right": -5.035616438
+          }
+        },
+        "centralized-full-info_minus_separate-no-links": {
+          "energy_cost_eur": {
+            "by_year": {
+              "1": 26.966484529,
+              "2": 30.353871836,
+              "3": 22.761339707
+            },
+            "days_left_higher": 996,
+            "days_left_lower": 99,
+            "days_tied": 0,
+            "mean_difference_left_minus_right": 26.693898691
+          },
+          "missed_trips_total": {
+            "by_year": {
+              "1": -3.210958904,
+              "2": -3.252054795,
+              "3": -3.073972603
+            },
+            "days_left_higher": 0,
+            "days_left_lower": 1095,
+            "days_tied": 0,
+            "mean_difference_left_minus_right": -3.178995434
+          },
+          "peak_kw": {
+            "by_year": {
+              "1": -7.590848812,
+              "2": -8.208386527,
+              "3": -8.141128128
+            },
+            "days_left_higher": 146,
+            "days_left_lower": 686,
+            "days_tied": 263,
+            "mean_difference_left_minus_right": -7.980121156
+          },
+          "unresolved_passengers_total": {
+            "by_year": {
+              "1": -0.098630137,
+              "2": -0.219178082,
+              "3": -0.065753425
+            },
+            "days_left_higher": 2,
+            "days_left_lower": 43,
+            "days_tied": 1050,
+            "mean_difference_left_minus_right": -0.127853881
+          },
+          "waiting_minutes_per_passenger_A": {
+            "by_year": {
+              "1": 0.0,
+              "2": 0.0,
+              "3": 0.0
+            },
+            "days_left_higher": 0,
+            "days_left_lower": 0,
+            "days_tied": 1095,
+            "mean_difference_left_minus_right": 0.0
+          },
+          "waiting_minutes_per_passenger_B": {
+            "by_year": {
+              "1": -23.761178599,
+              "2": -24.133367795,
+              "3": -22.81985009
+            },
+            "days_left_higher": 0,
+            "days_left_lower": 1095,
+            "days_tied": 0,
+            "mean_difference_left_minus_right": -23.571465495
+          },
+          "waiting_person_hours_total": {
+            "by_year": {
+              "1": -41.978082192,
+              "2": -42.635616438,
+              "3": -40.315068493
+            },
+            "days_left_higher": 0,
+            "days_left_lower": 1095,
+            "days_tied": 0,
+            "mean_difference_left_minus_right": -41.642922374
+          }
+        },
+        "routed-both-delay0_minus_separate-no-links": {
+          "energy_cost_eur": {
+            "by_year": {
+              "1": 17.021532927,
+              "2": 16.314417368,
+              "3": 13.13317701
+            },
+            "days_left_higher": 853,
+            "days_left_lower": 242,
+            "days_tied": 0,
+            "mean_difference_left_minus_right": 15.489709102
+          },
+          "missed_trips_total": {
+            "by_year": {
+              "1": -2.84109589,
+              "2": -2.701369863,
+              "3": -2.701369863
+            },
+            "days_left_higher": 0,
+            "days_left_lower": 1076,
+            "days_tied": 19,
+            "mean_difference_left_minus_right": -2.747945205
+          },
+          "peak_kw": {
+            "by_year": {
+              "1": -5.643342638,
+              "2": -6.032008309,
+              "3": -6.206297034
+            },
+            "days_left_higher": 161,
+            "days_left_lower": 661,
+            "days_tied": 273,
+            "mean_difference_left_minus_right": -5.960549327
+          },
+          "unresolved_passengers_total": {
+            "by_year": {
+              "1": 0.032876712,
+              "2": 0.142465753,
+              "3": 0.153424658
+            },
+            "days_left_higher": 46,
+            "days_left_lower": 37,
+            "days_tied": 1012,
+            "mean_difference_left_minus_right": 0.109589041
+          },
+          "waiting_minutes_per_passenger_A": {
+            "by_year": {
+              "1": 0.0,
+              "2": 0.0,
+              "3": 0.0
+            },
+            "days_left_higher": 0,
+            "days_left_lower": 0,
+            "days_tied": 1095,
+            "mean_difference_left_minus_right": 0.0
+          },
+          "waiting_minutes_per_passenger_B": {
+            "by_year": {
+              "1": -21.365210649,
+              "2": -20.41457741,
+              "3": -20.383561644
+            },
+            "days_left_higher": 20,
+            "days_left_lower": 1075,
+            "days_tied": 0,
+            "mean_difference_left_minus_right": -20.721116567
+          },
+          "waiting_person_hours_total": {
+            "by_year": {
+              "1": -37.745205479,
+              "2": -36.065753425,
+              "3": -36.010958904
+            },
+            "days_left_higher": 20,
+            "days_left_lower": 1075,
+            "days_tied": 0,
+            "mean_difference_left_minus_right": -36.607305936
+          }
+        },
+        "routed-both-delay2_minus_separate-no-links": {
+          "energy_cost_eur": {
+            "by_year": {
+              "1": 10.117539248,
+              "2": 9.549846077,
+              "3": 5.927582293
+            },
+            "days_left_higher": 761,
+            "days_left_lower": 334,
+            "days_tied": 0,
+            "mean_difference_left_minus_right": 8.531655873
+          },
+          "missed_trips_total": {
+            "by_year": {
+              "1": -2.906849315,
+              "2": -2.830136986,
+              "3": -2.761643836
+            },
+            "days_left_higher": 0,
+            "days_left_lower": 1095,
+            "days_tied": 0,
+            "mean_difference_left_minus_right": -2.832876712
+          },
+          "peak_kw": {
+            "by_year": {
+              "1": -2.878835158,
+              "2": -2.509171375,
+              "3": -3.392070141
+            },
+            "days_left_higher": 201,
+            "days_left_lower": 482,
+            "days_tied": 412,
+            "mean_difference_left_minus_right": -2.926692225
+          },
+          "unresolved_passengers_total": {
+            "by_year": {
+              "1": -0.098630137,
+              "2": -0.18630137,
+              "3": -0.076712329
+            },
+            "days_left_higher": 1,
+            "days_left_lower": 34,
+            "days_tied": 1060,
+            "mean_difference_left_minus_right": -0.120547945
+          },
+          "waiting_minutes_per_passenger_A": {
+            "by_year": {
+              "1": 0.0,
+              "2": 0.0,
+              "3": 0.0
+            },
+            "days_left_higher": 0,
+            "days_left_lower": 0,
+            "days_tied": 1095,
+            "mean_difference_left_minus_right": 0.0
+          },
+          "waiting_minutes_per_passenger_B": {
+            "by_year": {
+              "1": -22.097182734,
+              "2": -21.697079349,
+              "3": -21.327991729
+            },
+            "days_left_higher": 0,
+            "days_left_lower": 1095,
+            "days_tied": 0,
+            "mean_difference_left_minus_right": -21.707417937
+          },
+          "waiting_person_hours_total": {
+            "by_year": {
+              "1": -39.038356164,
+              "2": -38.331506849,
+              "3": -37.679452055
+            },
+            "days_left_higher": 0,
+            "days_left_lower": 1095,
+            "days_tied": 0,
+            "mean_difference_left_minus_right": -38.349771689
+          }
+        },
+        "routed-both-delay4_minus_separate-no-links": {
+          "energy_cost_eur": {
+            "by_year": {
+              "1": 2.897896985,
+              "2": 3.477549855,
+              "3": 0.025375933
+            },
+            "days_left_higher": 567,
+            "days_left_lower": 528,
+            "days_tied": 0,
+            "mean_difference_left_minus_right": 2.133607591
+          },
+          "missed_trips_total": {
+            "by_year": {
+              "1": -1.263013699,
+              "2": -1.298630137,
+              "3": -1.224657534
+            },
+            "days_left_higher": 0,
+            "days_left_lower": 706,
+            "days_tied": 389,
+            "mean_difference_left_minus_right": -1.262100457
+          },
+          "peak_kw": {
+            "by_year": {
+              "1": -1.130064936,
+              "2": -1.193512655,
+              "3": -1.921863157
+            },
+            "days_left_higher": 97,
+            "days_left_lower": 301,
+            "days_tied": 697,
+            "mean_difference_left_minus_right": -1.415146916
+          },
+          "unresolved_passengers_total": {
+            "by_year": {
+              "1": -0.109589041,
+              "2": -0.109589041,
+              "3": -0.098630137
+            },
+            "days_left_higher": 0,
+            "days_left_lower": 29,
+            "days_tied": 1066,
+            "mean_difference_left_minus_right": -0.105936073
+          },
+          "waiting_minutes_per_passenger_A": {
+            "by_year": {
+              "1": 0.0,
+              "2": 0.0,
+              "3": 0.0
+            },
+            "days_left_higher": 0,
+            "days_left_lower": 0,
+            "days_tied": 1095,
+            "mean_difference_left_minus_right": 0.0
+          },
+          "waiting_minutes_per_passenger_B": {
+            "by_year": {
+              "1": -13.294908245,
+              "2": -13.781855776,
+              "3": -12.907211165
+            },
+            "days_left_higher": 0,
+            "days_left_lower": 1095,
+            "days_tied": 0,
+            "mean_difference_left_minus_right": -13.327991729
+          },
+          "waiting_person_hours_total": {
+            "by_year": {
+              "1": -23.487671233,
+              "2": -24.347945205,
+              "3": -22.802739726
+            },
+            "days_left_higher": 0,
+            "days_left_lower": 1095,
+            "days_tied": 0,
+            "mean_difference_left_minus_right": -23.546118721
+          }
+        }
+      },
+      "schema": "coupled-city-pilot-analysis/v1",
+      "unit_of_analysis": "service day inside three held-out 8,760-hour CityLearn year blocks (1,095 days per variant); descriptive deterministic pilot",
+      "variants": {
+        "centralized-full-info": {
+          "by_year": {
+            "1": {
+              "days": 365,
+              "mean_energy_cost_eur": 636.151366346,
+              "mean_peak_kw": 219.495917347,
+              "total_missed_trips": 15,
+              "total_unresolved_passengers": 16,
+              "total_waiting_person_hours": 200.0
+            },
+            "2": {
+              "days": 365,
+              "mean_energy_cost_eur": 653.832183831,
+              "mean_peak_kw": 225.198755356,
+              "total_missed_trips": 12,
+              "total_unresolved_passengers": 0,
+              "total_waiting_person_hours": 132.0
+            },
+            "3": {
+              "days": 365,
+              "mean_energy_cost_eur": 625.060031023,
+              "mean_peak_kw": 215.962755815,
+              "total_missed_trips": 15,
+              "total_unresolved_passengers": 16,
+              "total_waiting_person_hours": 200.0
+            }
+          },
+          "days": 1095,
+          "delay_hours": 0,
+          "e_to_t_link": true,
+          "family": "centralized",
+          "mean": {
+            "battery_spill_kwh": 0.0,
+            "energy_cost_eur": 638.3478604,
+            "grid_import_kwh": 3452.269666197,
+            "missed_trips_total": 0.038356164,
+            "peak_kw": 220.219142839,
+            "unresolved_passengers_total": 0.029223744,
+            "waiting_person_hours_A": 0.0,
+            "waiting_person_hours_B": 0.485844749,
+            "waiting_person_hours_total": 0.485844749
+          },
+          "role": "central",
+          "t_to_e_link": true,
+          "totals": {
+            "days": 1095,
+            "days_with_missed_trips": 14,
+            "demand_passengers_total": 269370,
+            "max_chargers_used": 3,
+            "max_energy_balance_error": 0.0,
+            "missed_trips_A": 0,
+            "missed_trips_B": 42,
+            "missed_trips_total": 42,
+            "route_A_waiting_minutes_per_passenger": 0.0,
+            "route_B_minus_A_waiting_minutes_per_passenger": 0.275006462,
+            "route_B_waiting_minutes_per_passenger": 0.275006462,
+            "served_passengers_total": 269338,
+            "unresolved_passengers_total": 32,
+            "waiting_person_hours_A": 0.0,
+            "waiting_person_hours_B": 532.0,
+            "waiting_person_hours_total": 532.0
+          }
+        },
+        "routed-both-delay0": {
+          "by_year": {
+            "1": {
+              "days": 365,
+              "mean_energy_cost_eur": 626.206414744,
+              "mean_peak_kw": 221.443423522,
+              "total_missed_trips": 150,
+              "total_unresolved_passengers": 64,
+              "total_waiting_person_hours": 1745.0
+            },
+            "2": {
+              "days": 365,
+              "mean_energy_cost_eur": 639.792729363,
+              "mean_peak_kw": 227.375133573,
+              "total_missed_trips": 213,
+              "total_unresolved_passengers": 132,
+              "total_waiting_person_hours": 2530.0
+            },
+            "3": {
+              "days": 365,
+              "mean_energy_cost_eur": 615.431868326,
+              "mean_peak_kw": 217.89758691,
+              "total_missed_trips": 151,
+              "total_unresolved_passengers": 96,
+              "total_waiting_person_hours": 1771.0
+            }
+          },
+          "days": 1095,
+          "delay_hours": 0,
+          "e_to_t_link": true,
+          "family": "routed",
+          "mean": {
+            "battery_spill_kwh": 0.0,
+            "energy_cost_eur": 627.143670811,
+            "grid_import_kwh": 3389.981839194,
+            "missed_trips_total": 0.469406393,
+            "peak_kw": 222.238714668,
+            "unresolved_passengers_total": 0.266666667,
+            "waiting_person_hours_A": 0.0,
+            "waiting_person_hours_B": 5.521461187,
+            "waiting_person_hours_total": 5.521461187
+          },
+          "role": "routed",
+          "t_to_e_link": true,
+          "totals": {
+            "days": 1095,
+            "days_with_missed_trips": 332,
+            "demand_passengers_total": 269370,
+            "max_chargers_used": 3,
+            "max_energy_balance_error": 0.0,
+            "missed_trips_A": 0,
+            "missed_trips_B": 514,
+            "missed_trips_total": 514,
+            "route_A_waiting_minutes_per_passenger": 0.0,
+            "route_B_minus_A_waiting_minutes_per_passenger": 3.125355389,
+            "route_B_waiting_minutes_per_passenger": 3.125355389,
+            "served_passengers_total": 269078,
+            "unresolved_passengers_total": 292,
+            "waiting_person_hours_A": 0.0,
+            "waiting_person_hours_B": 6046.0,
+            "waiting_person_hours_total": 6046.0
+          }
+        },
+        "routed-both-delay2": {
+          "by_year": {
+            "1": {
+              "days": 365,
+              "mean_energy_cost_eur": 619.302421064,
+              "mean_peak_kw": 224.207931002,
+              "total_missed_trips": 126,
+              "total_unresolved_passengers": 16,
+              "total_waiting_person_hours": 1273.0
+            },
+            "2": {
+              "days": 365,
+              "mean_energy_cost_eur": 633.028158072,
+              "mean_peak_kw": 230.897970507,
+              "total_missed_trips": 166,
+              "total_unresolved_passengers": 12,
+              "total_waiting_person_hours": 1703.0
+            },
+            "3": {
+              "days": 365,
+              "mean_energy_cost_eur": 608.226273609,
+              "mean_peak_kw": 220.711813803,
+              "total_missed_trips": 129,
+              "total_unresolved_passengers": 12,
+              "total_waiting_person_hours": 1162.0
+            }
+          },
+          "days": 1095,
+          "delay_hours": 2,
+          "e_to_t_link": true,
+          "family": "routed",
+          "mean": {
+            "battery_spill_kwh": 0.0,
+            "energy_cost_eur": 620.185617582,
+            "grid_import_kwh": 3356.248123433,
+            "missed_trips_total": 0.384474886,
+            "peak_kw": 225.272571771,
+            "unresolved_passengers_total": 0.03652968,
+            "waiting_person_hours_A": 0.0,
+            "waiting_person_hours_B": 3.778995434,
+            "waiting_person_hours_total": 3.778995434
+          },
+          "role": "routed",
+          "t_to_e_link": true,
+          "totals": {
+            "days": 1095,
+            "days_with_missed_trips": 292,
+            "demand_passengers_total": 269370,
+            "max_chargers_used": 3,
+            "max_energy_balance_error": 0.0,
+            "missed_trips_A": 0,
+            "missed_trips_B": 421,
+            "missed_trips_total": 421,
+            "route_A_waiting_minutes_per_passenger": 0.0,
+            "route_B_minus_A_waiting_minutes_per_passenger": 2.139054019,
+            "route_B_waiting_minutes_per_passenger": 2.139054019,
+            "served_passengers_total": 269330,
+            "unresolved_passengers_total": 40,
+            "waiting_person_hours_A": 0.0,
+            "waiting_person_hours_B": 4138.0,
+            "waiting_person_hours_total": 4138.0
+          }
+        },
+        "routed-both-delay4": {
+          "by_year": {
+            "1": {
+              "days": 365,
+              "mean_energy_cost_eur": 612.082778802,
+              "mean_peak_kw": 225.956701224,
+              "total_missed_trips": 726,
+              "total_unresolved_passengers": 12,
+              "total_waiting_person_hours": 6949.0
+            },
+            "2": {
+              "days": 365,
+              "mean_energy_cost_eur": 626.955861849,
+              "mean_peak_kw": 232.213629227,
+              "total_missed_trips": 725,
+              "total_unresolved_passengers": 40,
+              "total_waiting_person_hours": 6807.0
+            },
+            "3": {
+              "days": 365,
+              "mean_energy_cost_eur": 602.324067248,
+              "mean_peak_kw": 222.182020787,
+              "total_missed_trips": 690,
+              "total_unresolved_passengers": 4,
+              "total_waiting_person_hours": 6592.0
+            }
+          },
+          "days": 1095,
+          "delay_hours": 4,
+          "e_to_t_link": true,
+          "family": "routed",
+          "mean": {
+            "battery_spill_kwh": 0.0,
+            "energy_cost_eur": 613.7875693,
+            "grid_import_kwh": 3239.94474346,
+            "missed_trips_total": 1.955251142,
+            "peak_kw": 226.784117079,
+            "unresolved_passengers_total": 0.051141553,
+            "waiting_person_hours_A": 0.0,
+            "waiting_person_hours_B": 18.582648402,
+            "waiting_person_hours_total": 18.582648402
+          },
+          "role": "routed",
+          "t_to_e_link": true,
+          "totals": {
+            "days": 1095,
+            "days_with_missed_trips": 1095,
+            "demand_passengers_total": 269370,
+            "max_chargers_used": 3,
+            "max_energy_balance_error": 0.0,
+            "missed_trips_A": 0,
+            "missed_trips_B": 2141,
+            "missed_trips_total": 2141,
+            "route_A_waiting_minutes_per_passenger": 0.0,
+            "route_B_minus_A_waiting_minutes_per_passenger": 10.518480227,
+            "route_B_waiting_minutes_per_passenger": 10.518480227,
+            "served_passengers_total": 269314,
+            "unresolved_passengers_total": 56,
+            "waiting_person_hours_A": 0.0,
+            "waiting_person_hours_B": 20348.0,
+            "waiting_person_hours_total": 20348.0
+          }
+        },
+        "routed-energy-to-transit-only": {
+          "by_year": {
+            "1": {
+              "days": 365,
+              "mean_energy_cost_eur": 629.178504227,
+              "mean_peak_kw": 221.443423522,
+              "total_missed_trips": 150,
+              "total_unresolved_passengers": 64,
+              "total_waiting_person_hours": 1745.0
+            },
+            "2": {
+              "days": 365,
+              "mean_energy_cost_eur": 642.791577951,
+              "mean_peak_kw": 227.375133573,
+              "total_missed_trips": 213,
+              "total_unresolved_passengers": 132,
+              "total_waiting_person_hours": 2530.0
+            },
+            "3": {
+              "days": 365,
+              "mean_energy_cost_eur": 618.525084872,
+              "mean_peak_kw": 217.89758691,
+              "total_missed_trips": 151,
+              "total_unresolved_passengers": 96,
+              "total_waiting_person_hours": 1771.0
+            }
+          },
+          "days": 1095,
+          "delay_hours": 0,
+          "e_to_t_link": true,
+          "family": "routed",
+          "mean": {
+            "battery_spill_kwh": 0.0,
+            "energy_cost_eur": 630.165055683,
+            "grid_import_kwh": 3406.767310707,
+            "missed_trips_total": 0.469406393,
+            "peak_kw": 222.238714668,
+            "unresolved_passengers_total": 0.266666667,
+            "waiting_person_hours_A": 0.0,
+            "waiting_person_hours_B": 5.521461187,
+            "waiting_person_hours_total": 5.521461187
+          },
+          "role": "routed",
+          "t_to_e_link": false,
+          "totals": {
+            "days": 1095,
+            "days_with_missed_trips": 332,
+            "demand_passengers_total": 269370,
+            "max_chargers_used": 3,
+            "max_energy_balance_error": 0.0,
+            "missed_trips_A": 0,
+            "missed_trips_B": 514,
+            "missed_trips_total": 514,
+            "route_A_waiting_minutes_per_passenger": 0.0,
+            "route_B_minus_A_waiting_minutes_per_passenger": 3.125355389,
+            "route_B_waiting_minutes_per_passenger": 3.125355389,
+            "served_passengers_total": 269078,
+            "unresolved_passengers_total": 292,
+            "waiting_person_hours_A": 0.0,
+            "waiting_person_hours_B": 6046.0,
+            "waiting_person_hours_total": 6046.0
+          }
+        },
+        "routed-transit-to-energy-only": {
+          "by_year": {
+            "1": {
+              "days": 365,
+              "mean_energy_cost_eur": 606.212792334,
+              "mean_peak_kw": 227.08676616,
+              "total_missed_trips": 1187,
+              "total_unresolved_passengers": 52,
+              "total_waiting_person_hours": 15522.0
+            },
+            "2": {
+              "days": 365,
+              "mean_energy_cost_eur": 620.479463407,
+              "mean_peak_kw": 233.407141882,
+              "total_missed_trips": 1199,
+              "total_unresolved_passengers": 80,
+              "total_waiting_person_hours": 15694.0
+            },
+            "3": {
+              "days": 365,
+              "mean_energy_cost_eur": 599.20547477,
+              "mean_peak_kw": 224.103883944,
+              "total_missed_trips": 1137,
+              "total_unresolved_passengers": 40,
+              "total_waiting_person_hours": 14915.0
+            }
+          },
+          "days": 1095,
+          "delay_hours": 0,
+          "e_to_t_link": false,
+          "family": "routed",
+          "mean": {
+            "battery_spill_kwh": 0.0,
+            "energy_cost_eur": 608.632576837,
+            "grid_import_kwh": 3155.708123856,
+            "missed_trips_total": 3.217351598,
+            "peak_kw": 228.199263995,
+            "unresolved_passengers_total": 0.157077626,
+            "waiting_person_hours_A": 0.0,
+            "waiting_person_hours_B": 42.128767123,
+            "waiting_person_hours_total": 42.128767123
+          },
+          "role": "routed",
+          "t_to_e_link": true,
+          "totals": {
+            "days": 1095,
+            "days_with_missed_trips": 1095,
+            "demand_passengers_total": 269370,
+            "max_chargers_used": 3,
+            "max_energy_balance_error": 0.0,
+            "missed_trips_A": 0,
+            "missed_trips_B": 3523,
+            "missed_trips_total": 3523,
+            "route_A_waiting_minutes_per_passenger": 0.0,
+            "route_B_minus_A_waiting_minutes_per_passenger": 23.846471957,
+            "route_B_waiting_minutes_per_passenger": 23.846471957,
+            "served_passengers_total": 269198,
+            "unresolved_passengers_total": 172,
+            "waiting_person_hours_A": 0.0,
+            "waiting_person_hours_B": 46131.0,
+            "waiting_person_hours_total": 46131.0
+          }
+        },
+        "separate-no-links": {
+          "by_year": {
+            "1": {
+              "days": 365,
+              "mean_energy_cost_eur": 609.184881817,
+              "mean_peak_kw": 227.08676616,
+              "total_missed_trips": 1187,
+              "total_unresolved_passengers": 52,
+              "total_waiting_person_hours": 15522.0
+            },
+            "2": {
+              "days": 365,
+              "mean_energy_cost_eur": 623.478311995,
+              "mean_peak_kw": 233.407141882,
+              "total_missed_trips": 1199,
+              "total_unresolved_passengers": 80,
+              "total_waiting_person_hours": 15694.0
+            },
+            "3": {
+              "days": 365,
+              "mean_energy_cost_eur": 602.298691316,
+              "mean_peak_kw": 224.103883944,
+              "total_missed_trips": 1137,
+              "total_unresolved_passengers": 40,
+              "total_waiting_person_hours": 14915.0
+            }
+          },
+          "days": 1095,
+          "delay_hours": 0,
+          "e_to_t_link": false,
+          "family": "separate",
+          "mean": {
+            "battery_spill_kwh": 0.0,
+            "energy_cost_eur": 611.653961709,
+            "grid_import_kwh": 3172.493595369,
+            "missed_trips_total": 3.217351598,
+            "peak_kw": 228.199263995,
+            "unresolved_passengers_total": 0.157077626,
+            "waiting_person_hours_A": 0.0,
+            "waiting_person_hours_B": 42.128767123,
+            "waiting_person_hours_total": 42.128767123
+          },
+          "role": "separate",
+          "t_to_e_link": false,
+          "totals": {
+            "days": 1095,
+            "days_with_missed_trips": 1095,
+            "demand_passengers_total": 269370,
+            "max_chargers_used": 3,
+            "max_energy_balance_error": 0.0,
+            "missed_trips_A": 0,
+            "missed_trips_B": 3523,
+            "missed_trips_total": 3523,
+            "route_A_waiting_minutes_per_passenger": 0.0,
+            "route_B_minus_A_waiting_minutes_per_passenger": 23.846471957,
+            "route_B_waiting_minutes_per_passenger": 23.846471957,
+            "served_passengers_total": 269198,
+            "unresolved_passengers_total": 172,
+            "waiting_person_hours_A": 0.0,
+            "waiting_person_hours_B": 46131.0,
+            "waiting_person_hours_total": 46131.0
+          }
+        }
+      }
+    },
+    "protocol.json": {
+      "date": "2026-12-22",
+      "energy12_adapter": {
+        "battery_eta_one_way": 0.9486832980505138,
+        "battery_round_trip_efficiency": 0.9,
+        "battery_rule": "discharge above 95 kW target down to target; charge only from PV surplus; never grid-charge",
+        "battery_target_kw": 95.0,
+        "community_building_base": "sum over two buildings of non_shiftable_load + dhw_demand/dhw_efficiency + cooling_demand/cooling_COP + heating_demand/heating_COP",
+        "community_pv": "sum of PV nominal_power * solar_generation_W_per_kW / 1000",
+        "feeder_limit_kw": 120.0,
+        "shared_battery_kwh": 220.0,
+        "shared_battery_power_kw": 115.0,
+        "source": "pinned CityLearn challenge_2021 weather/load/PV/schema files copied from Study 12",
+        "tariff_schedule_eur_per_kwh": [
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.1,
+          0.18,
+          0.18,
+          0.18,
+          0.18,
+          0.18,
+          0.18,
+          0.18,
+          0.18,
+          0.18,
+          0.18,
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.3,
+          0.1,
+          0.1
+        ]
+      },
+      "limitations": [
+        "One pinned CityLearn 2021 two-building energy scenario and synthetic two-route electric bus adaptation; not a physical district.",
+        "Study 09 upstream is a 3,600-second interchange fixture; daily fleet schedule and charger parameters are an explicit new adaptation layer, not a claim about the upstream fixture.",
+        "Fleet/day populations are deterministic weather-shock days; no independent empirical sample or statistical generalization.",
+        "Link delay is a fixed integer-hour age, not a network protocol simulation."
+      ],
+      "message_contract": {
+        "delay_rule": "received_hour = issued_hour + delay_hours; no message delivered before delay reaches 0",
+        "energy->transit": "headroom message payload = feeder_limit - building_net(source hour); issued hour = received hour - delay; used only when received and payload >= 40.0 kW to permit discretionary precharging",
+        "link_removal": "missing link behaves as no message; separate has both links removed; central uses current full state without message delay",
+        "transit->energy": "bus charging demand message payload = actual bus charger load at source hour; used as battery-rule estimate when received"
+      },
+      "policies": {
+        "centralized": "service-first joint scheduler fills all charger slots with mandatory then discretionary eligible buses; community battery uses actual current bus charging",
+        "routed": "threshold mandatory charging plus discretionary precharging when received energy->transit headroom >= threshold; energy battery uses delayed transit->energy message if present",
+        "separate": "independent transit just-in-time charging and building-only battery rule; no messages"
+      },
+      "release_boundary": "Local exploratory co-simulation only. No remote writes, publication, merge or deposit. No citywide or delivery claim.",
+      "schema": "coupled-city-pilot-protocol/v1",
+      "shared_clock": {
+        "clock": "integer local hour 0..23 within each day; day 0..364 within pinned CityLearn year blocks 1..3",
+        "days_per_year": 365,
+        "held_out_citylearn_years": [
+          1,
+          2,
+          3
+        ],
+        "hours_per_day": 24
+      },
+      "sources": {
+        "files": {
+          "data/citylearn_v3.8.4_challenge_2021/Building_1.csv": "ca20a1b109f47dbd0f583d5bff19dc0b7f1ba10558b4e6f7321be62b1e6a7a54",
+          "data/citylearn_v3.8.4_challenge_2021/Building_2.csv": "9a9a8ca45f393191c0c7598dc61b5141f5a90caa4a2a0c740fe53aef10120722",
+          "data/citylearn_v3.8.4_challenge_2021/LICENSE": "cf8ca9083bab22bae2f2fa07e64827c0fbb71f0ebb73a21420455c0b11ef4ed4",
+          "data/citylearn_v3.8.4_challenge_2021/schema.json": "aea895bc4e7236eebac25a382e98d609741339eabcab0b96d0893b988c402362",
+          "data/citylearn_v3.8.4_challenge_2021/weather.csv": "916902d635a21a40a2a252e8dcd7f4b377eb1c36fefdaaa88830f38b2d858811",
+          "data/transit09/LICENSE": "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a",
+          "data/transit09/domain.json": "3c9d2ccdfb33aeaa108c45469a1c6588edd9a182a8a5eebf1fce876b159904d7",
+          "data/transit09/primary.json": "ee8ff0f191bba862f526d1794c98e0819efe69d3b3dfad604a891d273a457af8",
+          "data/transit09/public-primary.json": "c71b6796a43610326a42101a87b5a19b43c024c9d5357431cb73e9893d6295ee",
+          "data/transit09/public-second.json": "e70a6800f7d49e74b8b9309fd78014bb31a169db31c482329c4bb83b39bb61ca",
+          "data/transit09/second.json": "d7a66abeb27a3eed3775f423a8121eb861f131d2b032b1110d6f6bc5ea60e46d",
+          "data/transit09/transfer-holds.gnn.md": "e6c6a8b3b8e53481fae5977632f501ed80b7ae4406b4d8bcb5ba3866f2e2e5c0"
+        },
+        "manifest": "data/source.json",
+        "manifest_sha256": "baf6ccd875822c3bb2f035519d66f54bf79e495d74bdc4de96c4fcb1343ae9dd",
+        "sources": {
+          "citylearn": {
+            "commit": "46af9a2979ce4b5216cd19f71d290eb07456c6ef",
+            "dataset": "citylearn_challenge_2021",
+            "license": "MIT",
+            "repository": "https://github.com/citylearn-project/CityLearn",
+            "tag": "v3.8.4"
+          },
+          "transit09": {
+            "commit": "6a69456680f5e0d57e19bf5adbe032735a0c87de",
+            "files": "domain.json, transfer-holds model, settings and public evidence receipts",
+            "license": "MIT",
+            "repository": "https://github.com/ActiveInferenceInstitute/gnn-domain-transit"
+          }
+        }
+      },
+      "study": "Deferred Study 30: The city as coupled infrastructure",
+      "transit09_adapter": {
+        "arrival_multiplier_24h": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          1.5,
+          1.5,
+          1.5,
+          1.5,
+          0.8,
+          0.8,
+          0.8,
+          0.8,
+          0.8,
+          0.8,
+          1.4,
+          1.4,
+          1.4,
+          1.4,
+          0.7,
+          0.7,
+          0.0,
+          0.0
+        ],
+        "arrivals_base_per_hour": {
+          "A": 8,
+          "B": 6
+        },
+        "base_trip_energy_kwh": {
+          "A": 55.0,
+          "B": 65.0
+        },
+        "bus_battery_kwh": 110.0,
+        "bus_schedule": {
+          "A0": [
+            6,
+            9,
+            12,
+            15,
+            18,
+            21
+          ],
+          "A1": [
+            7,
+            10,
+            13,
+            16,
+            19
+          ],
+          "A2": [
+            8,
+            11,
+            14,
+            17,
+            20
+          ],
+          "B0": [
+            6,
+            9,
+            12,
+            15,
+            18,
+            21
+          ],
+          "B1": [
+            7,
+            10,
+            13,
+            16,
+            19
+          ],
+          "B2": [
+            8,
+            11,
+            14,
+            17,
+            20
+          ]
+        },
+        "buses": [
+          "A0",
+          "A1",
+          "A2",
+          "B0",
+          "B1",
+          "B2"
+        ],
+        "buses_per_route": 3,
+        "charge_efficiency": 0.95,
+        "charger_count": 3,
+        "charger_power_kw": 45.0,
+        "daily_adaptation": "two routes and three buses per route are retained; departures are adapted to hourly service hours 06..21 on a daily electric-depot episode",
+        "routes": [
+          "A",
+          "B"
+        ],
+        "schedule_hours": [
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15,
+          16,
+          17,
+          18,
+          19,
+          20,
+          21
+        ],
+        "seat_capacity": 20,
+        "stored_per_charge_hour_kwh": 42.75,
+        "travel_shock_days": [
+          45,
+          140,
+          230,
+          320
+        ],
+        "travel_shock_factor": 1.2,
+        "upstream_commit": "6a69456680f5e0d57e19bf5adbe032735a0c87de",
+        "upstream_fixture": "two routes, three buses per route, twenty-seat capacity, 600-second scheduled spacing in Study 09 primary fixture",
+        "upstream_repository": "ActiveInferenceInstitute/gnn-domain-transit",
+        "weather_energy_factor": "1 + 0.012*max(0, 12-T_out) + 0.006*max(0, T_out-26), clipped [1.0, 1.35]"
+      },
+      "units": {
+        "cost": "EUR",
+        "electric_energy": "kWh",
+        "electric_power": "kW",
+        "seats": "passengers per scheduled trip",
+        "time": "one hour per step (kWh = average kW over one hour)",
+        "waiting": "passenger-hours then passenger-minutes per passenger"
+      },
+      "variants": [
+        {
+          "delay_hours": 0,
+          "e_to_t_link": false,
+          "family": "separate",
+          "label": "separate-no-links",
+          "role": "separate",
+          "t_to_e_link": false
+        },
+        {
+          "delay_hours": 0,
+          "e_to_t_link": true,
+          "family": "routed",
+          "label": "routed-both-delay0",
+          "role": "routed",
+          "t_to_e_link": true
+        },
+        {
+          "delay_hours": 2,
+          "e_to_t_link": true,
+          "family": "routed",
+          "label": "routed-both-delay2",
+          "role": "routed",
+          "t_to_e_link": true
+        },
+        {
+          "delay_hours": 4,
+          "e_to_t_link": true,
+          "family": "routed",
+          "label": "routed-both-delay4",
+          "role": "routed",
+          "t_to_e_link": true
+        },
+        {
+          "delay_hours": 0,
+          "e_to_t_link": true,
+          "family": "routed",
+          "label": "routed-energy-to-transit-only",
+          "role": "routed",
+          "t_to_e_link": false
+        },
+        {
+          "delay_hours": 0,
+          "e_to_t_link": false,
+          "family": "routed",
+          "label": "routed-transit-to-energy-only",
+          "role": "routed",
+          "t_to_e_link": true
+        },
+        {
+          "delay_hours": 0,
+          "e_to_t_link": true,
+          "family": "centralized",
+          "label": "centralized-full-info",
+          "role": "central",
+          "t_to_e_link": true
+        }
+      ]
+    }
+  },
+  "evidence_files_sha256": {
+    "analysis.json": "6445b76f39dd56a7213a03d36fa1a59f742110dcd0d49ee33f83f00ffbe5e078",
+    "protocol.json": "93e1dcac0abf23eb1335f1ca4303cb1a3d3285f2ebb4630d8bfd4bf60137c2e8"
+  },
+  "evidence_manifest_sha256": "f2fa56a293f93e766f195a30571bdeff2155c91ea446ebfb1185625e843b0b8e",
+  "study": "30",
+  "title": "The city as coupled infrastructure"
+}

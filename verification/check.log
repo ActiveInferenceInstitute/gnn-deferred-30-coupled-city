@@ -1,0 +1,20 @@
+test_battery_rule_shaves_and_absorbs_surplus (test_data_model.DataAndModelTests.test_battery_rule_shaves_and_absorbs_surplus) ... ok
+test_bus_charge_step_and_soc_round_trip (test_data_model.DataAndModelTests.test_bus_charge_step_and_soc_round_trip) ... ok
+test_depot_schedule_matches_two_routes_three_buses (test_data_model.DataAndModelTests.test_depot_schedule_matches_two_routes_three_buses) ... ok
+test_energy_account_balances (test_data_model.DataAndModelTests.test_energy_account_balances) ... ok
+test_manifest_pins_citylearn_and_transit09 (test_data_model.DataAndModelTests.test_manifest_pins_citylearn_and_transit09) ... ok
+test_three_held_out_years_are_complete (test_data_model.DataAndModelTests.test_three_held_out_years_are_complete) ... ok
+test_trip_energy_weather_and_shock (test_data_model.DataAndModelTests.test_trip_energy_weather_and_shock) ... ok
+test_all_variants_run_day_and_close_balance (test_simulate.CoupledSimulationTests.test_all_variants_run_day_and_close_balance) ... ok
+test_linked_route_improves_service_over_separate_on_full_year (test_simulate.CoupledSimulationTests.test_linked_route_improves_service_over_separate_on_full_year) ... ok
+test_messages_match_links_and_delay (test_simulate.CoupledSimulationTests.test_messages_match_links_and_delay) ... ok
+test_same_day_is_deterministic (test_simulate.CoupledSimulationTests.test_same_day_is_deterministic) ... ok
+test_trace_is_24_balanced_hours (test_simulate.CoupledSimulationTests.test_trace_is_24_balanced_hours) ... ok
+test_full_experiment_gate_and_summary (test_study.CoupledStudyTests.test_full_experiment_gate_and_summary) ... ok
+test_protocol_shared_clock_units_messages (test_study.CoupledStudyTests.test_protocol_shared_clock_units_messages) ... ok
+test_sample_trace_clock_messages_and_delay (test_study.CoupledStudyTests.test_sample_trace_clock_messages_and_delay) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 1.779s
+
+OK

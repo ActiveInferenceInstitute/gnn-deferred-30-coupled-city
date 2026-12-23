@@ -1,0 +1,3 @@
+# Design at a glance
+
+![Design at a glance: seven coupled-city variants share an hourly clock, pinned CityLearn two-building energy profile, Study 09-derived two-route electric bus depot, common travel and weather shocks and feasible bounds; central uses current state while routed variants use timestamped headroom and charging messages.](figures/design.png){#fig:design width=100% fig-alt="Design at a glance: seven coupled-city variants share an hourly clock, pinned CityLearn two-building energy profile, Study 09-derived two-route electric bus depot, common travel and weather shocks and feasible bounds; central uses current state while routed variants use timestamped headroom and charging messages."}

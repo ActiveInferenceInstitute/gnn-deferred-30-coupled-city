@@ -1,0 +1,13 @@
+{
+  "development": {
+    "message_accuracy": 0.6,
+    "transfer_max": 10
+  },
+  "mechanism": {},
+  "stress": {
+    "capacity": 10,
+    "late_rate": 0.7,
+    "successor_capacity": 4,
+    "transfer_max": 18
+  }
+}

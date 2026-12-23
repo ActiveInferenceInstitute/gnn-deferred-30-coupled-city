@@ -1,0 +1,18 @@
+[project]
+name = "gnn-deferred-30-coupled-city"
+description = "The city as coupled infrastructure: hourly co-simulation of an electric bus depot and community energy feeder"
+version = "2026.12.23"
+requires-python = ">=3.14"
+dependencies = []
+license = "Apache-2.0"
+readme = "README.md"
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+target-version = "py314"
+line-length = 100
+
+[tool.ruff.lint]
+extend-select = ["B", "I"]

@@ -1,0 +1,11 @@
+{
+  "development": {
+    "shock": 12
+  },
+  "mechanism": {},
+  "stress": {
+    "demand": 0.105,
+    "dwell_per_rider": 3,
+    "shock": 65
+  }
+}
