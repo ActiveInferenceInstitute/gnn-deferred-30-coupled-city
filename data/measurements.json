@@ -973,7 +973,7 @@
           }
         }
       },
-      "study": "Deferred Study 30: The city as coupled infrastructure",
+      "study": "GNN Research Study 30: The city as coupled infrastructure",
       "transit09_adapter": {
         "arrival_multiplier_24h": [
           0.0,
@@ -1175,9 +1175,9 @@
   },
   "evidence_files_sha256": {
     "analysis.json": "6445b76f39dd56a7213a03d36fa1a59f742110dcd0d49ee33f83f00ffbe5e078",
-    "protocol.json": "93e1dcac0abf23eb1335f1ca4303cb1a3d3285f2ebb4630d8bfd4bf60137c2e8"
+    "protocol.json": "cc677cfe0b6cb946b65f713bc4bbbcd7266bd3980bf857f8a269a28fc37a702c"
   },
-  "evidence_manifest_sha256": "f2fa56a293f93e766f195a30571bdeff2155c91ea446ebfb1185625e843b0b8e",
+  "evidence_manifest_sha256": "d39b85d06e2486f39868590e04a59b2953573b4cc5b2502ba40eb5209edfc757",
   "study": "30",
   "title": "The city as coupled infrastructure"
 }

@@ -1,11 +1,11 @@
 {
   "code_files": {
-    "__init__.py": "98a765acf385d430770a3e4910341bfd1a78af7b4841da9bd6aea20a9408c3d3",
+    "__init__.py": "d366517fe71794f901a0151b1d114f28968e2864437cfd33de2aca3a8aeab0c6",
     "config.py": "1eb34eaec6b940739b6b0cd59e0cffdc2a0e8316d432863c821840fdfae4f978",
     "data.py": "788cf5be4868f1535a41e502f706c9aade61ee444cdc94fe119a84a824ecda47",
     "model.py": "c58d0892a82edb72799db7de0b2ba8d68125e44dba83a568445b9be59dc134cf",
     "simulate.py": "eb2e0178d8f9bddf8b346c9b4a581f82b666e29c1366aa32dc819ffdad2ef60d",
-    "study.py": "8b920f4ed3a4117234e1c4dd4a5a4bb015fedef8c2c972cd84cbf14923915b81"
+    "study.py": "e09e8497752e7ab2b83587bfbfa07d44166b3d54fa62a85449368051d3db16de"
   },
   "created_by": "city_study.study",
   "evidence_files": {
@@ -18,12 +18,12 @@
       "sha256": "381c75102271fbb29d20af75c1bf07c608f2258346c133e999cb0952348e074d"
     },
     "protocol.json": {
-      "bytes": 9159,
-      "sha256": "93e1dcac0abf23eb1335f1ca4303cb1a3d3285f2ebb4630d8bfd4bf60137c2e8"
+      "bytes": 9163,
+      "sha256": "cc677cfe0b6cb946b65f713bc4bbbcd7266bd3980bf857f8a269a28fc37a702c"
     },
     "report.md": {
-      "bytes": 2800,
-      "sha256": "6e0383e8c6454f23f06bf09d1678fdb06c00dc2236ae71df1da188b58dcc260a"
+      "bytes": 2804,
+      "sha256": "1fb8332f0dcd260f504db5029028f03b1adfdaf1a65cc87eb21ef7c82310f95f"
     },
     "sample-trace.json": {
       "bytes": 183965,

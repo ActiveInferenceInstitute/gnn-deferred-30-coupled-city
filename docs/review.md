@@ -77,10 +77,10 @@ energy/schedule constraints under shared clock, units, messages and equal
 feasible action bounds. Link delay/removal replays; distributional metrics are
 reported.
 
-**Remains deferred:** citywide or physical deployment claims, empirical bus
+**Remains out of scope:** citywide or physical deployment claims, empirical bus
 telemetry/charger data, full Study 09 hour-by-hour interchange integration,
 network protocol delay, multiple depots/operators, supply deliveries, and
-independent review. Study 30 remains unstarted in `Deferred.json`; this is a
+independent review. Study 30 remains unstarted in `Research.json`; this is a
 local pilot only.
 
 ## Limitations
