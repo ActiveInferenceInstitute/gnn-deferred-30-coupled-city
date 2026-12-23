@@ -1,0 +1,582 @@
+{
+  "code_files_sha256": {
+    "city_study/__init__.py": "98a765acf385d430770a3e4910341bfd1a78af7b4841da9bd6aea20a9408c3d3",
+    "city_study/config.py": "1eb34eaec6b940739b6b0cd59e0cffdc2a0e8316d432863c821840fdfae4f978",
+    "city_study/data.py": "788cf5be4868f1535a41e502f706c9aade61ee444cdc94fe119a84a824ecda47",
+    "city_study/model.py": "c58d0892a82edb72799db7de0b2ba8d68125e44dba83a568445b9be59dc134cf",
+    "city_study/simulate.py": "eb2e0178d8f9bddf8b346c9b4a581f82b666e29c1366aa32dc819ffdad2ef60d",
+    "city_study/study.py": "8b920f4ed3a4117234e1c4dd4a5a4bb015fedef8c2c972cd84cbf14923915b81",
+    "run.sh": "0ae91bf6db7c8581422f64c38948636a7795ed72623de3d6e2d42d1b0b8f5d10",
+    "tests/test_data_model.py": "0a45040e9e6a4e6580ad5853cb0ec583d1f36ebd01288bd5e7ee48ffc341c456",
+    "tests/test_simulate.py": "9c14bce8c2707a008e894f1e7031e15ffdcc04cf3066ec7ad79e4d43d5105be0",
+    "tests/test_study.py": "b9bae6a62c1c4fb664835a7dd63367e03378a66c9f1979bce8a007ca16809a4f",
+    "tools/make_receipt.py": "2356f5d6bf23963c561472b50ba09ed2b166c6dfef9c007ea2980f480351926a"
+  },
+  "data": {
+    "files": {
+      "data/citylearn_v3.8.4_challenge_2021/Building_1.csv": "ca20a1b109f47dbd0f583d5bff19dc0b7f1ba10558b4e6f7321be62b1e6a7a54",
+      "data/citylearn_v3.8.4_challenge_2021/Building_2.csv": "9a9a8ca45f393191c0c7598dc61b5141f5a90caa4a2a0c740fe53aef10120722",
+      "data/citylearn_v3.8.4_challenge_2021/LICENSE": "cf8ca9083bab22bae2f2fa07e64827c0fbb71f0ebb73a21420455c0b11ef4ed4",
+      "data/citylearn_v3.8.4_challenge_2021/schema.json": "aea895bc4e7236eebac25a382e98d609741339eabcab0b96d0893b988c402362",
+      "data/citylearn_v3.8.4_challenge_2021/weather.csv": "916902d635a21a40a2a252e8dcd7f4b377eb1c36fefdaaa88830f38b2d858811",
+      "data/transit09/LICENSE": "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a",
+      "data/transit09/domain.json": "3c9d2ccdfb33aeaa108c45469a1c6588edd9a182a8a5eebf1fce876b159904d7",
+      "data/transit09/primary.json": "ee8ff0f191bba862f526d1794c98e0819efe69d3b3dfad604a891d273a457af8",
+      "data/transit09/public-primary.json": "c71b6796a43610326a42101a87b5a19b43c024c9d5357431cb73e9893d6295ee",
+      "data/transit09/public-second.json": "e70a6800f7d49e74b8b9309fd78014bb31a169db31c482329c4bb83b39bb61ca",
+      "data/transit09/second.json": "d7a66abeb27a3eed3775f423a8121eb861f131d2b032b1110d6f6bc5ea60e46d",
+      "data/transit09/transfer-holds.gnn.md": "e6c6a8b3b8e53481fae5977632f501ed80b7ae4406b4d8bcb5ba3866f2e2e5c0"
+    },
+    "held_out_years": [
+      1,
+      2,
+      3
+    ],
+    "source_manifest": "data/source.json",
+    "source_manifest_sha256": "baf6ccd875822c3bb2f035519d66f54bf79e495d74bdc4de96c4fcb1343ae9dd",
+    "sources": {
+      "citylearn": {
+        "commit": "46af9a2979ce4b5216cd19f71d290eb07456c6ef",
+        "dataset": "citylearn_challenge_2021",
+        "license": "MIT",
+        "repository": "https://github.com/citylearn-project/CityLearn",
+        "tag": "v3.8.4"
+      },
+      "transit09": {
+        "commit": "6a69456680f5e0d57e19bf5adbe032735a0c87de",
+        "files": "domain.json, transfer-holds model, settings and public evidence receipts",
+        "license": "MIT",
+        "repository": "https://github.com/ActiveInferenceInstitute/gnn-domain-transit"
+      }
+    }
+  },
+  "deferred_rank": 30,
+  "evidence": {
+    "files_sha256": {
+      "analysis.json": "6445b76f39dd56a7213a03d36fa1a59f742110dcd0d49ee33f83f00ffbe5e078",
+      "day-results.json": "381c75102271fbb29d20af75c1bf07c608f2258346c133e999cb0952348e074d",
+      "protocol.json": "93e1dcac0abf23eb1335f1ca4303cb1a3d3285f2ebb4630d8bfd4bf60137c2e8",
+      "report.md": "6e0383e8c6454f23f06bf09d1678fdb06c00dc2236ae71df1da188b58dcc260a",
+      "sample-trace.json": "8c991bfb39dc1bf52c9182c3f987ab53e771fedee320fb436c7dbd7086017c65"
+    },
+    "manifest": "evidence/manifest.json",
+    "manifest_sha256": "f2fa56a293f93e766f195a30571bdeff2155c91ea446ebfb1185625e843b0b8e",
+    "replay": {
+      "command": "PYTHON=python3.13 sh run.sh verify",
+      "evidence_files_checked": 5,
+      "log": "verification/replay.log",
+      "log_sha256": "270b19eaac4d793a1f45456616df2e429940fb582c07e4f3fb1b62493cf19549",
+      "ok": true,
+      "replayed_files": 5
+    },
+    "study_run_log": "verification/study.log",
+    "study_run_log_sha256": "bd0c7dd5852f9ff301fde6e6fd0bd167032b8ff8d3d881678803335c4c206067"
+  },
+  "gate_checks": {
+    "all_day_metrics_finite": true,
+    "all_energy_balances_ok": true,
+    "charger_cap_respected": true,
+    "day_runs": 7665,
+    "expected_day_runs": 7665,
+    "held_out_years": [
+      1,
+      2,
+      3
+    ],
+    "max_chargers_used": 3,
+    "max_energy_balance_error": 0.0,
+    "pilot_gate_satisfied": true
+  },
+  "id": "30",
+  "name": "gnn-deferred-30-coupled-city",
+  "promotion_gate": {
+    "both_component_gates_locally_present": true,
+    "citywide_or_deployment_claims": "deferred",
+    "link_delay_and_removal_replayed": true,
+    "local_synthetic_gate_satisfied": true,
+    "original_deferred_entry_modified": false,
+    "shared_clock_units_message_contract": true,
+    "two_system_energy_schedule_closure": true
+  },
+  "python": "3.13.18",
+  "release": {
+    "merged": false,
+    "public_release": false,
+    "remote_actions": "none",
+    "state": "local exploratory candidate, unreleased",
+    "uploaded": false
+  },
+  "results": {
+    "variants": {
+      "centralized-full-info": {
+        "by_year": {
+          "1": {
+            "days": 365,
+            "mean_energy_cost_eur": 636.151366346,
+            "mean_peak_kw": 219.495917347,
+            "total_missed_trips": 15,
+            "total_unresolved_passengers": 16,
+            "total_waiting_person_hours": 200.0
+          },
+          "2": {
+            "days": 365,
+            "mean_energy_cost_eur": 653.832183831,
+            "mean_peak_kw": 225.198755356,
+            "total_missed_trips": 12,
+            "total_unresolved_passengers": 0,
+            "total_waiting_person_hours": 132.0
+          },
+          "3": {
+            "days": 365,
+            "mean_energy_cost_eur": 625.060031023,
+            "mean_peak_kw": 215.962755815,
+            "total_missed_trips": 15,
+            "total_unresolved_passengers": 16,
+            "total_waiting_person_hours": 200.0
+          }
+        },
+        "family": "centralized",
+        "link_configuration": {
+          "delay_hours": 0,
+          "e_to_t_link": true,
+          "t_to_e_link": true
+        },
+        "mean": {
+          "battery_spill_kwh": 0.0,
+          "energy_cost_eur": 638.3478604,
+          "grid_import_kwh": 3452.269666197,
+          "missed_trips_total": 0.038356164,
+          "peak_kw": 220.219142839,
+          "unresolved_passengers_total": 0.029223744,
+          "waiting_person_hours_A": 0.0,
+          "waiting_person_hours_B": 0.485844749,
+          "waiting_person_hours_total": 0.485844749
+        },
+        "role": "central",
+        "totals": {
+          "days": 1095,
+          "days_with_missed_trips": 14,
+          "demand_passengers_total": 269370,
+          "max_chargers_used": 3,
+          "max_energy_balance_error": 0.0,
+          "missed_trips_A": 0,
+          "missed_trips_B": 42,
+          "missed_trips_total": 42,
+          "route_A_waiting_minutes_per_passenger": 0.0,
+          "route_B_minus_A_waiting_minutes_per_passenger": 0.275006462,
+          "route_B_waiting_minutes_per_passenger": 0.275006462,
+          "served_passengers_total": 269338,
+          "unresolved_passengers_total": 32,
+          "waiting_person_hours_A": 0.0,
+          "waiting_person_hours_B": 532.0,
+          "waiting_person_hours_total": 532.0
+        }
+      },
+      "routed-both-delay0": {
+        "by_year": {
+          "1": {
+            "days": 365,
+            "mean_energy_cost_eur": 626.206414744,
+            "mean_peak_kw": 221.443423522,
+            "total_missed_trips": 150,
+            "total_unresolved_passengers": 64,
+            "total_waiting_person_hours": 1745.0
+          },
+          "2": {
+            "days": 365,
+            "mean_energy_cost_eur": 639.792729363,
+            "mean_peak_kw": 227.375133573,
+            "total_missed_trips": 213,
+            "total_unresolved_passengers": 132,
+            "total_waiting_person_hours": 2530.0
+          },
+          "3": {
+            "days": 365,
+            "mean_energy_cost_eur": 615.431868326,
+            "mean_peak_kw": 217.89758691,
+            "total_missed_trips": 151,
+            "total_unresolved_passengers": 96,
+            "total_waiting_person_hours": 1771.0
+          }
+        },
+        "family": "routed",
+        "link_configuration": {
+          "delay_hours": 0,
+          "e_to_t_link": true,
+          "t_to_e_link": true
+        },
+        "mean": {
+          "battery_spill_kwh": 0.0,
+          "energy_cost_eur": 627.143670811,
+          "grid_import_kwh": 3389.981839194,
+          "missed_trips_total": 0.469406393,
+          "peak_kw": 222.238714668,
+          "unresolved_passengers_total": 0.266666667,
+          "waiting_person_hours_A": 0.0,
+          "waiting_person_hours_B": 5.521461187,
+          "waiting_person_hours_total": 5.521461187
+        },
+        "role": "routed",
+        "totals": {
+          "days": 1095,
+          "days_with_missed_trips": 332,
+          "demand_passengers_total": 269370,
+          "max_chargers_used": 3,
+          "max_energy_balance_error": 0.0,
+          "missed_trips_A": 0,
+          "missed_trips_B": 514,
+          "missed_trips_total": 514,
+          "route_A_waiting_minutes_per_passenger": 0.0,
+          "route_B_minus_A_waiting_minutes_per_passenger": 3.125355389,
+          "route_B_waiting_minutes_per_passenger": 3.125355389,
+          "served_passengers_total": 269078,
+          "unresolved_passengers_total": 292,
+          "waiting_person_hours_A": 0.0,
+          "waiting_person_hours_B": 6046.0,
+          "waiting_person_hours_total": 6046.0
+        }
+      },
+      "routed-both-delay2": {
+        "by_year": {
+          "1": {
+            "days": 365,
+            "mean_energy_cost_eur": 619.302421064,
+            "mean_peak_kw": 224.207931002,
+            "total_missed_trips": 126,
+            "total_unresolved_passengers": 16,
+            "total_waiting_person_hours": 1273.0
+          },
+          "2": {
+            "days": 365,
+            "mean_energy_cost_eur": 633.028158072,
+            "mean_peak_kw": 230.897970507,
+            "total_missed_trips": 166,
+            "total_unresolved_passengers": 12,
+            "total_waiting_person_hours": 1703.0
+          },
+          "3": {
+            "days": 365,
+            "mean_energy_cost_eur": 608.226273609,
+            "mean_peak_kw": 220.711813803,
+            "total_missed_trips": 129,
+            "total_unresolved_passengers": 12,
+            "total_waiting_person_hours": 1162.0
+          }
+        },
+        "family": "routed",
+        "link_configuration": {
+          "delay_hours": 2,
+          "e_to_t_link": true,
+          "t_to_e_link": true
+        },
+        "mean": {
+          "battery_spill_kwh": 0.0,
+          "energy_cost_eur": 620.185617582,
+          "grid_import_kwh": 3356.248123433,
+          "missed_trips_total": 0.384474886,
+          "peak_kw": 225.272571771,
+          "unresolved_passengers_total": 0.03652968,
+          "waiting_person_hours_A": 0.0,
+          "waiting_person_hours_B": 3.778995434,
+          "waiting_person_hours_total": 3.778995434
+        },
+        "role": "routed",
+        "totals": {
+          "days": 1095,
+          "days_with_missed_trips": 292,
+          "demand_passengers_total": 269370,
+          "max_chargers_used": 3,
+          "max_energy_balance_error": 0.0,
+          "missed_trips_A": 0,
+          "missed_trips_B": 421,
+          "missed_trips_total": 421,
+          "route_A_waiting_minutes_per_passenger": 0.0,
+          "route_B_minus_A_waiting_minutes_per_passenger": 2.139054019,
+          "route_B_waiting_minutes_per_passenger": 2.139054019,
+          "served_passengers_total": 269330,
+          "unresolved_passengers_total": 40,
+          "waiting_person_hours_A": 0.0,
+          "waiting_person_hours_B": 4138.0,
+          "waiting_person_hours_total": 4138.0
+        }
+      },
+      "routed-both-delay4": {
+        "by_year": {
+          "1": {
+            "days": 365,
+            "mean_energy_cost_eur": 612.082778802,
+            "mean_peak_kw": 225.956701224,
+            "total_missed_trips": 726,
+            "total_unresolved_passengers": 12,
+            "total_waiting_person_hours": 6949.0
+          },
+          "2": {
+            "days": 365,
+            "mean_energy_cost_eur": 626.955861849,
+            "mean_peak_kw": 232.213629227,
+            "total_missed_trips": 725,
+            "total_unresolved_passengers": 40,
+            "total_waiting_person_hours": 6807.0
+          },
+          "3": {
+            "days": 365,
+            "mean_energy_cost_eur": 602.324067248,
+            "mean_peak_kw": 222.182020787,
+            "total_missed_trips": 690,
+            "total_unresolved_passengers": 4,
+            "total_waiting_person_hours": 6592.0
+          }
+        },
+        "family": "routed",
+        "link_configuration": {
+          "delay_hours": 4,
+          "e_to_t_link": true,
+          "t_to_e_link": true
+        },
+        "mean": {
+          "battery_spill_kwh": 0.0,
+          "energy_cost_eur": 613.7875693,
+          "grid_import_kwh": 3239.94474346,
+          "missed_trips_total": 1.955251142,
+          "peak_kw": 226.784117079,
+          "unresolved_passengers_total": 0.051141553,
+          "waiting_person_hours_A": 0.0,
+          "waiting_person_hours_B": 18.582648402,
+          "waiting_person_hours_total": 18.582648402
+        },
+        "role": "routed",
+        "totals": {
+          "days": 1095,
+          "days_with_missed_trips": 1095,
+          "demand_passengers_total": 269370,
+          "max_chargers_used": 3,
+          "max_energy_balance_error": 0.0,
+          "missed_trips_A": 0,
+          "missed_trips_B": 2141,
+          "missed_trips_total": 2141,
+          "route_A_waiting_minutes_per_passenger": 0.0,
+          "route_B_minus_A_waiting_minutes_per_passenger": 10.518480227,
+          "route_B_waiting_minutes_per_passenger": 10.518480227,
+          "served_passengers_total": 269314,
+          "unresolved_passengers_total": 56,
+          "waiting_person_hours_A": 0.0,
+          "waiting_person_hours_B": 20348.0,
+          "waiting_person_hours_total": 20348.0
+        }
+      },
+      "routed-energy-to-transit-only": {
+        "by_year": {
+          "1": {
+            "days": 365,
+            "mean_energy_cost_eur": 629.178504227,
+            "mean_peak_kw": 221.443423522,
+            "total_missed_trips": 150,
+            "total_unresolved_passengers": 64,
+            "total_waiting_person_hours": 1745.0
+          },
+          "2": {
+            "days": 365,
+            "mean_energy_cost_eur": 642.791577951,
+            "mean_peak_kw": 227.375133573,
+            "total_missed_trips": 213,
+            "total_unresolved_passengers": 132,
+            "total_waiting_person_hours": 2530.0
+          },
+          "3": {
+            "days": 365,
+            "mean_energy_cost_eur": 618.525084872,
+            "mean_peak_kw": 217.89758691,
+            "total_missed_trips": 151,
+            "total_unresolved_passengers": 96,
+            "total_waiting_person_hours": 1771.0
+          }
+        },
+        "family": "routed",
+        "link_configuration": {
+          "delay_hours": 0,
+          "e_to_t_link": true,
+          "t_to_e_link": false
+        },
+        "mean": {
+          "battery_spill_kwh": 0.0,
+          "energy_cost_eur": 630.165055683,
+          "grid_import_kwh": 3406.767310707,
+          "missed_trips_total": 0.469406393,
+          "peak_kw": 222.238714668,
+          "unresolved_passengers_total": 0.266666667,
+          "waiting_person_hours_A": 0.0,
+          "waiting_person_hours_B": 5.521461187,
+          "waiting_person_hours_total": 5.521461187
+        },
+        "role": "routed",
+        "totals": {
+          "days": 1095,
+          "days_with_missed_trips": 332,
+          "demand_passengers_total": 269370,
+          "max_chargers_used": 3,
+          "max_energy_balance_error": 0.0,
+          "missed_trips_A": 0,
+          "missed_trips_B": 514,
+          "missed_trips_total": 514,
+          "route_A_waiting_minutes_per_passenger": 0.0,
+          "route_B_minus_A_waiting_minutes_per_passenger": 3.125355389,
+          "route_B_waiting_minutes_per_passenger": 3.125355389,
+          "served_passengers_total": 269078,
+          "unresolved_passengers_total": 292,
+          "waiting_person_hours_A": 0.0,
+          "waiting_person_hours_B": 6046.0,
+          "waiting_person_hours_total": 6046.0
+        }
+      },
+      "routed-transit-to-energy-only": {
+        "by_year": {
+          "1": {
+            "days": 365,
+            "mean_energy_cost_eur": 606.212792334,
+            "mean_peak_kw": 227.08676616,
+            "total_missed_trips": 1187,
+            "total_unresolved_passengers": 52,
+            "total_waiting_person_hours": 15522.0
+          },
+          "2": {
+            "days": 365,
+            "mean_energy_cost_eur": 620.479463407,
+            "mean_peak_kw": 233.407141882,
+            "total_missed_trips": 1199,
+            "total_unresolved_passengers": 80,
+            "total_waiting_person_hours": 15694.0
+          },
+          "3": {
+            "days": 365,
+            "mean_energy_cost_eur": 599.20547477,
+            "mean_peak_kw": 224.103883944,
+            "total_missed_trips": 1137,
+            "total_unresolved_passengers": 40,
+            "total_waiting_person_hours": 14915.0
+          }
+        },
+        "family": "routed",
+        "link_configuration": {
+          "delay_hours": 0,
+          "e_to_t_link": false,
+          "t_to_e_link": true
+        },
+        "mean": {
+          "battery_spill_kwh": 0.0,
+          "energy_cost_eur": 608.632576837,
+          "grid_import_kwh": 3155.708123856,
+          "missed_trips_total": 3.217351598,
+          "peak_kw": 228.199263995,
+          "unresolved_passengers_total": 0.157077626,
+          "waiting_person_hours_A": 0.0,
+          "waiting_person_hours_B": 42.128767123,
+          "waiting_person_hours_total": 42.128767123
+        },
+        "role": "routed",
+        "totals": {
+          "days": 1095,
+          "days_with_missed_trips": 1095,
+          "demand_passengers_total": 269370,
+          "max_chargers_used": 3,
+          "max_energy_balance_error": 0.0,
+          "missed_trips_A": 0,
+          "missed_trips_B": 3523,
+          "missed_trips_total": 3523,
+          "route_A_waiting_minutes_per_passenger": 0.0,
+          "route_B_minus_A_waiting_minutes_per_passenger": 23.846471957,
+          "route_B_waiting_minutes_per_passenger": 23.846471957,
+          "served_passengers_total": 269198,
+          "unresolved_passengers_total": 172,
+          "waiting_person_hours_A": 0.0,
+          "waiting_person_hours_B": 46131.0,
+          "waiting_person_hours_total": 46131.0
+        }
+      },
+      "separate-no-links": {
+        "by_year": {
+          "1": {
+            "days": 365,
+            "mean_energy_cost_eur": 609.184881817,
+            "mean_peak_kw": 227.08676616,
+            "total_missed_trips": 1187,
+            "total_unresolved_passengers": 52,
+            "total_waiting_person_hours": 15522.0
+          },
+          "2": {
+            "days": 365,
+            "mean_energy_cost_eur": 623.478311995,
+            "mean_peak_kw": 233.407141882,
+            "total_missed_trips": 1199,
+            "total_unresolved_passengers": 80,
+            "total_waiting_person_hours": 15694.0
+          },
+          "3": {
+            "days": 365,
+            "mean_energy_cost_eur": 602.298691316,
+            "mean_peak_kw": 224.103883944,
+            "total_missed_trips": 1137,
+            "total_unresolved_passengers": 40,
+            "total_waiting_person_hours": 14915.0
+          }
+        },
+        "family": "separate",
+        "link_configuration": {
+          "delay_hours": 0,
+          "e_to_t_link": false,
+          "t_to_e_link": false
+        },
+        "mean": {
+          "battery_spill_kwh": 0.0,
+          "energy_cost_eur": 611.653961709,
+          "grid_import_kwh": 3172.493595369,
+          "missed_trips_total": 3.217351598,
+          "peak_kw": 228.199263995,
+          "unresolved_passengers_total": 0.157077626,
+          "waiting_person_hours_A": 0.0,
+          "waiting_person_hours_B": 42.128767123,
+          "waiting_person_hours_total": 42.128767123
+        },
+        "role": "separate",
+        "totals": {
+          "days": 1095,
+          "days_with_missed_trips": 1095,
+          "demand_passengers_total": 269370,
+          "max_chargers_used": 3,
+          "max_energy_balance_error": 0.0,
+          "missed_trips_A": 0,
+          "missed_trips_B": 3523,
+          "missed_trips_total": 3523,
+          "route_A_waiting_minutes_per_passenger": 0.0,
+          "route_B_minus_A_waiting_minutes_per_passenger": 23.846471957,
+          "route_B_waiting_minutes_per_passenger": 23.846471957,
+          "served_passengers_total": 269198,
+          "unresolved_passengers_total": 172,
+          "waiting_person_hours_A": 0.0,
+          "waiting_person_hours_B": 46131.0,
+          "waiting_person_hours_total": 46131.0
+        }
+      }
+    }
+  },
+  "schema": "gnn-deferred-study-verification/v1",
+  "stage": "exploratory-local-pilot",
+  "test_runs": {
+    "Python 3.13.18": {
+      "command": "PYTHON=python3.13 sh run.sh check",
+      "log": "verification/check.log",
+      "log_sha256": "b7ddb4c497ddf264edfebbb4648954fb3d9324356b8ec1a61e079b317d4dc4a4",
+      "skipped": 0,
+      "status": "pass",
+      "test_index": "verification/test-index.csv",
+      "test_index_sha256": "05522d600fa789d57ff46191fb561509d9d3ed4709faa240759e1bc3e805ae3d",
+      "tests": 15
+    }
+  },
+  "verification_logs_sha256": {
+    "verification/check.log": "b7ddb4c497ddf264edfebbb4648954fb3d9324356b8ec1a61e079b317d4dc4a4",
+    "verification/replay.log": "270b19eaac4d793a1f45456616df2e429940fb582c07e4f3fb1b62493cf19549",
+    "verification/study.log": "bd0c7dd5852f9ff301fde6e6fd0bd167032b8ff8d3d881678803335c4c206067",
+    "verification/test-index.csv": "05522d600fa789d57ff46191fb561509d9d3ed4709faa240759e1bc3e805ae3d"
+  },
+  "verified_utc": "2026-12-23T00:07:36+00:00"
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": "template-infrastructure-figure-registry-v1",
+  "figures": [
+    {
+      "filename": "design.png",
+      "caption": "Design at a glance: seven coupled-city variants share an hourly clock, pinned CityLearn two-building energy profile, Study 09-derived two-route electric bus depot, common travel and weather shocks and feasible bounds; central uses current state while routed variants use timestamped headroom and charging messages.",
+      "label": "fig:design",
+      "metadata": {
+        "alt_text": "Design at a glance: seven coupled-city variants share an hourly clock, pinned CityLearn two-building energy profile, Study 09-derived two-route electric bus depot, common travel and weather shocks and feasible bounds; central uses current state while routed variants use timestamped headroom and charging messages."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "results.png",
+      "caption": "Variant comparison over 1,095 service days per variant: mean peak demand, mean energy cost, total missed trips and route B waiting minutes per passenger for separate, routed delay 0/2/4, link-removal and centralized variants.",
+      "label": "fig:results",
+      "metadata": {
+        "alt_text": "Variant comparison over 1,095 service days per variant: mean peak demand, mean energy cost, total missed trips and route B waiting minutes per passenger for separate, routed delay 0/2/4, link-removal and centralized variants."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "delay.png",
+      "caption": "Delay and link-removal stress on the shared message contract: routed variants with 0, 2 and 4 hour delay and one-way link removal; removing transit-to-energy leaves service identical to separate, while removing energy-to-transit preserves routed delay-0 service and shifts cost.",
+      "label": "fig:delay",
+      "metadata": {
+        "alt_text": "Delay and link-removal stress on the shared message contract: routed variants with 0, 2 and 4 hour delay and one-way link removal; removing transit-to-energy leaves service identical to separate, while removing energy-to-transit preserves routed delay-0 service and shifts cost."
+      },
+      "generated_by": "scripts/illustrate.py"
+    },
+    {
+      "filename": "checks.png",
+      "caption": "Gate checks and route-level distribution: all 7,665 day runs close energy balance, charger use stays within three chargers, message timestamps satisfy the delay rule, and all missed trips occur on route B.",
+      "label": "fig:checks",
+      "metadata": {
+        "alt_text": "Gate checks and route-level distribution: all 7,665 day runs close energy balance, charger use stays within three chargers, message timestamps satisfy the delay rule, and all missed trips occur on route B."
+      },
+      "generated_by": "scripts/illustrate.py"
+    }
+  ]
+}

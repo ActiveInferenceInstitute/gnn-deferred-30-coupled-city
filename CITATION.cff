@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+title: "The city as coupled infrastructure: when should the bus fleet and the grid plan together?"
+message: "Preprint manuscript; unreleased, no DOI assigned."
+type: preprint
+authors:
+  - family-names: Friedman
+    given-names: Daniel Ari
+    affiliation: Active Inference Institute
+    orcid: https://orcid.org/0000-0001-6232-9096
+version: "2026.12.23"
+license: Apache-2.0
+repository-code: https://github.com/ActiveInferenceInstitute/gnn-deferred-30-coupled-city
+abstract: >-
+  A seven-variant co-simulation coupling an electric bus depot to a pinned CityLearn two-building community-energy feeder
+  on a shared hourly clock, with message delays/removals and a centralized full-information comparator.
+keywords:
+  - coupled infrastructure
+  - transit
+  - community energy
+  - co-simulation
+  - message delay
+  - reproducibility
