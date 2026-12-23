@@ -1,6 +1,12 @@
 # The city as coupled infrastructure: when should the bus fleet and the grid plan together?
 
-**Status: unreleased research preprint; no DOI assigned.** Publication-ready manuscript for Deferred
+[Read the paper](paper/gnn-domain-coupled-city.pdf) · [Manuscript source](docs/manuscript/) · [Reproduce the work](docs/release.md) · [Evidence](evidence/) · [Source release v2026.12.23](https://github.com/ActiveInferenceInstitute/gnn-domain-coupled-city/tree/v2026.12.23)
+
+Daniel Ari Friedman · Active Inference Institute · [daniel@activeinference.institute](mailto:daniel@activeinference.institute)
+
+**Preprint** · [DOI 10.5281/zenodo.25579913](https://doi.org/10.5281/zenodo.25579913) · [Concept DOI 10.5281/zenodo.25579912](https://doi.org/10.5281/zenodo.25579912) · [Zenodo record 25579913](https://zenodo.org/records/25579913) · [Source release v2026.12.23](https://github.com/ActiveInferenceInstitute/gnn-domain-coupled-city/releases/tag/v2026.12.23) · [Offline HTML](paper/gnn-domain-coupled-city.html) · [Source on main](https://github.com/ActiveInferenceInstitute/gnn-domain-coupled-city/tree/main)
+
+**Status: published research preprint; DOI [10.5281/zenodo.25579913](https://doi.org/10.5281/zenodo.25579913) · Source release [v2026.12.23](https://github.com/ActiveInferenceInstitute/gnn-domain-coupled-city/tree/v2026.12.23).** Publication-ready manuscript for Deferred
 Study 30 of the Active Inference Institute GNN program, with the verified two-system pilot code,
 pinned inputs, evidence, tests, local receipt, six-chapter manuscript and tracked PDF, HTML and
 offline receipt.
