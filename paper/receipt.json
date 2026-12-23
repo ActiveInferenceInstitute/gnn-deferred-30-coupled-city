@@ -1,8 +1,8 @@
 {
-  "source_sha256": "1ade1b87ce9508f653b0fa098d84e29cbd95eecea76e232ec820f77e02a72be4",
+  "source_sha256": "de00c97c7efff1c9b6e9acde93638dbca9039e84317f5dfc7b4b4aa5088a11c3",
   "formal_blocks": {},
   "numbered_equations": {},
-  "offline_sha256": "e05867a1c90d64853973be5ececc95d5df2ec3fdd65260854659ea613c35d13d",
+  "offline_sha256": "61a6549d1b6e0345f48a917fb038e48475ae249141ae3281d1990681f75e0f45",
   "figures": 5,
   "pages": 14,
   "mathml": 0,
@@ -17,7 +17,7 @@
     "fig:delay",
     "fig:checks"
   ],
-  "commit": "8a1796b696a54c2b29a56c66c76ecaf844ebd582",
-  "pdf_sha256": "6dfc2dc633c2ffb1f89714c0bceaa52e0b407bd68d10b0e7dc4268d46d4d9ea8",
+  "commit": "f89caf96e43c2107a49aa678440bf73d98fc081b",
+  "pdf_sha256": "b37a8e8a4cc173e27b8038dad72fdd356df0af21ad8659fdc3108d77819e597a",
   "evidence_manifest_sha256": "f2fa56a293f93e766f195a30571bdeff2155c91ea446ebfb1185625e843b0b8e"
 }
