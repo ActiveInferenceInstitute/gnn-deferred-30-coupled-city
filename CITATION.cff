@@ -26,6 +26,9 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.25579912
     description: "Concept DOI for the preprint series"
+  - type: url
+    value: https://www.alphaxiv.org/abs/2612.bus-fleet-grid-joint-planning
+    description: alphaXiv AI Track discussion page
 preferred-citation:
   type: unpublished
   title: "The city as coupled infrastructure: when should the bus fleet and the grid plan together?"
